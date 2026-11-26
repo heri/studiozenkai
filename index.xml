@@ -16,18 +16,11 @@
       <description>&lt;p&gt;A finance director spent two months of evenings and weekends building software with Claude. Not a toy. A full replacement for his company&amp;rsquo;s purchasing and accounting tools. It worked. It would save tens of thousands of dollars a year. Then someone asked three questions: who else can log in, where is the data backed up, and what happens when he&amp;rsquo;s on vacation?&lt;/p&gt;&#xA;&lt;p&gt;Silence.&lt;/p&gt;</description>
     </item>
     <item>
-      <title>The Coin Has to Be Earned</title>
-      <link>https://studiozenkai.com/post/the-coin-has-to-be-earned/</link>
-      <pubDate>Sat, 01 Aug 2026 08:00:00 -0400</pubDate>
-      <guid>https://studiozenkai.com/post/the-coin-has-to-be-earned/</guid>
-      <description>&lt;p&gt;When I was a kid in Madagascar, physical education was standing in rows with wooden rifles. Straight, left, right, up, down. Shout. Repeat. Real achievement was rare, and when it happened, it happened without ceremony.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Teaching an AI to Run My Chalet While I&#39;m at the Beach</title>
+      <title>Arthur Knows the Wifi Password</title>
       <link>https://studiozenkai.com/post/castoros-ai-butler-arthur/</link>
       <pubDate>Tue, 21 Jul 2026 09:00:00 -0400</pubDate>
       <guid>https://studiozenkai.com/post/castoros-ai-butler-arthur/</guid>
-      <description>&lt;p&gt;&lt;a href=&#34;https://castoros.app&#34;&gt;CastorOS&lt;/a&gt; is the platform I&amp;rsquo;ve been building to automate the boring, repetitive parts of running an Airbnb: door codes, thermostats, guest messages, the works. The big idea is simple: you should be able to go off-grid for a weekend, phone dead, no bars, and not worry that a guest is standing at your door with no idea how to get in.&lt;/p&gt;</description>
+      <description>&lt;p&gt;11pm, on my phone, in bed. A guest wants the wifi password. Again. I&amp;rsquo;ve hosted &lt;a href=&#34;https://studiozenkai.com/post/airbnb-vacation-home/&#34;&gt;my own chalet&lt;/a&gt; for six years, and somewhere in year two I noticed something obvious in hindsight: guests almost never ask anything new.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Japan Does Not Shout</title>
@@ -147,6 +140,13 @@
       <pubDate>Fri, 05 Apr 2024 12:00:00 &#43;0000</pubDate>
       <guid>https://studiozenkai.com/post/decathlon-the-people-gear/</guid>
       <description>&lt;p&gt;There is a sports store called Decathlon. My kids call it &amp;ldquo;the blue store&amp;rdquo;. Maybe you&amp;rsquo;ve heard of it. If you have a family or even just a pair of feet, you should go there. It is not for gold medalists. Or for Everest climbers. But it&amp;rsquo;s for the rest of us &amp;ndash; the folks who want to move, to play and try something new without emptying the bank.&lt;/p&gt;&#xA;&lt;p&gt;Decathlon makes &amp;ldquo;good enough&amp;rdquo; sports gear. The kind you grab when you are not trying to hit records, or just break a sweat. What they offer is designed and tested in house. Proven materials, solid construction with minimal waste, built to withstand rowdy kids. Personally, I&amp;rsquo;ve seen Decathlon products survive multiple accidents. Can&amp;rsquo;t say the same for shinier brands that cost multiple more.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Levenshtein Rust gem</title>
+      <link>https://studiozenkai.com/post/levenshtein-rust/</link>
+      <pubDate>Mon, 04 Mar 2024 06:00:00 -0400</pubDate>
+      <guid>https://studiozenkai.com/post/levenshtein-rust/</guid>
+      <description>&lt;p&gt;Given &lt;a href=&#34;https://github.com/heri&#34;&gt;my Github profile&lt;/a&gt; and &lt;a href=&#34;https://studiozenkai.com/post/&#34;&gt;published articles&lt;/a&gt;, it is clear my favorite programming language is Ruby, an elegant and concise language that brings results, fast.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

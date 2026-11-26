@@ -1,56 +1,50 @@
 +++
 date = "2026-07-21T09:00:00-04:00"
-title = "Teaching an AI to Run My Chalet While I'm at the Beach"
+title = "Arthur Knows the Wifi Password"
 tags = ['software', 'elixir', 'phoenix', 'AI', 'airbnb', 'entrepreneurship']
 +++
 
-[CastorOS](https://castoros.app) is the platform I've been building to automate the boring, repetitive parts of running an Airbnb: door codes, thermostats, guest messages, the works. The big idea is simple: you should be able to go off-grid for a weekend, phone dead, no bars, and not worry that a guest is standing at your door with no idea how to get in.
+11pm, on my phone, in bed. A guest wants the wifi password. Again. I've hosted [my own chalet](https://studiozenkai.com/post/airbnb-vacation-home/) for six years, and somewhere in year two I noticed something obvious in hindsight: guests almost never ask anything new.
 
 <!--more-->
 
-## Six years of the same nine questions
+What's the wifi password. What time is check-in. Are pets allowed. How do I start the BBQ. The answer to nearly every message is already sitting somewhere: in the listing description, in the Q&A section, or in a reply I typed out for a different guest months ago. I was manually re-answering the same few questions, forever, at 11pm, on my phone, in bed.
 
-I've hosted [my own chalet](https://studiozenkai.com/post/airbnb-vacation-home/) for six years now. Somewhere in year two, I noticed something obvious in hindsight: guests almost never ask anything new. What's the wifi password. What time is check-in. Are pets allowed. How do I start the BBQ. The answer to nearly every message is already sitting somewhere: in the listing description, in the Q&A section, or in a reply I typed out for a different guest months ago. I was manually re-answering the same nine questions, forever, at 11pm, on my phone, in bed.
+So I built something to answer them. It lives in [CastorOS](https://castoros.app), the platform I've been building to run the boring parts of an Airbnb: door codes, thermostats, guest messages.
 
-That repetition is the whole thesis behind CastorOS's newest piece: a chat assistant, grounded entirely in *your* property's actual content, that answers those questions so you don't have to.
+I named him Arthur, because "the digital butler" needed a name and Arthur felt right. Guests type a question into a chat bubble on the property page. Arthur answers from the property's own description, house rules and amenity guides, and from nothing else. If he doesn't know, or the topic is sensitive (an emergency, a complaint, anything about money), he stops and hands the conversation to me, with the full transcript.
 
-## New territory: Phoenix
+An AI assistant that hallucinates a check-out time is worse than no assistant at all.
 
-CastorOS itself is written in [Elixir](https://elixir-lang.org) on Phoenix — a first for me. Most of my work has been Ruby and JavaScript, so LiveView's server-rendered, no-JS-framework-needed model took some rewiring. It's been a genuinely pleasant surprise for a product like this: guest-facing pages that update in real time (a host replies, the guest's screen updates, no polling, no client-side state management) basically fall out of the framework for free. But Phoenix wasn't really the point of this project. The point was the second new thing.
+CastorOS is written in [Elixir](https://elixir-lang.org) on Phoenix, my first time off Ruby and JavaScript. When I reply to a guest, their screen updates on its own. No polling, no JavaScript framework.
 
-## New territory: AI-enabled chat
+![Arthur's chat window open on the L'Etoile Rouge chalet page. A guest asks "Is there wildlife?" and Arthur answers in English from the chalet's own description.](/images/arthur001.png "A guest's question, answered from the chalet's own page.")
 
-I named him Arthur, because "the digital butler" needed a name and Arthur felt right. Guests type a question into a chat bubble on the property page. Arthur answers: grounded in the property's own description, house rules, and per-amenity guides. It never invents an answer it doesn't have. If it doesn't know, or the topic is sensitive (a real emergency, a complaint, anything about money), it stops and hands the conversation to me, with the full transcript, instantly.
+## What kept me up
 
-That "never invent an answer" part is the whole game. An AI assistant that hallucinates a check-out time is worse than no assistant at all.
+**Context caching.** Every guest question means re-sending the property's full corpus (description, house rules, every amenity guide) to the LLM. Do that on every message and you pay full price, every time, for the same paragraphs. Prompt caching fixes it: the corpus is cached once, and later questions only pay for the new tokens. It only works, though, if the system prompt is byte-for-byte identical across calls for the same property. One stray dynamic value (a timestamp, a random ID) in the wrong place silently busts the cache and you're back to paying full price without realizing it.
 
-![arthur-chat-property-page](/images/arthur001.png "the floating chat bubble open on the property page, mid-conversation with a guest question and Arthur's answer")
+**Deciding what a message is asking for.** Not every message is a corpus question. Some are booking inquiries ("how much for next weekend?"). Some aren't guests yet, just someone poking around before booking. So two separate decisions run under the hood: a `get_visitor_intent` classifier for "is this person trying to book, or just browsing" (an anonymous visitor gets a few free questions before Arthur hands off), and a `get_booking_intent` check for "is this message about price or availability."
 
-## The technical concerns that actually kept me up
+For price, I didn't use the LLM at all. A keyword list ("how much," "combien coûte," "availability," "nightly rate") and some date math. Free. Fast. And it can't make up a number. A guest who asks about price gets the real one, from the rate table.
 
-Building "an AI chatbot" is the easy 20%. Building one you would trust unsupervised on a real booking is the other 80%. A few of the problems worth writing down:
+**What happens after launch.** The failures that matter aren't the ones you catch in testing. They're 429 rate limits and 503s from the LLM provider at 9pm on a Saturday, when your dashboard isn't open. So my admin view has a small "Arthur health" panel: call volume, error rate over the last 24 hours, whether context caching is healthy.
 
-**Context caching.** Every guest question means re-sending the property's full corpus (description, house rules, every amenity guide) to the LLM as context. If we do that on every single message and we are paying full price, every time, for the same paragraphs. Explicit prompt caching solves this: the corpus gets cached server-side once, and subsequent questions in the same conversation only pay for the new tokens. It only works, though, if your system prompt is byte-for-byte identical across calls for the same property. One stray dynamic value (a timestamp, a random ID) in the wrong place silently busts the cache and you're back to paying full price without realizing it.
+**Escalation.** Certain topics (safety, money, anything emotionally loaded) skip the AI entirely and go straight to me, and the guest is told plainly that a human is now looking at it. A guest forgives "let me get my host." A guess, not so much.
 
-**Deciding what a message is actually asking for.** Not every message is a corpus question. Some are booking inquiries ("how much for next weekend?"). Some are from someone who isn't even a guest yet. It can be an anonymous visitor poking around before booking. I ended up with two separate decisions running under the hood: a `get_visitor_intent` classifier for "is this person actually trying to book, or just browsing" (an anonymous visitor gets a few free questions before Arthur decides whether to keep engaging or hand off), and a `get_booking_intent` check for "is this specific message about price or availability." For the booking check, I deliberately did *not* reach for the LLM but instead a keyword match against a fixed list of phrases ("how much," "combien coûte," "availability," "nightly rate") plus a hardcoded date-math path is faster, free, and critically never wrong in a way that matters. If a guest asks about price, they get a real number from the actual rate table, not a plausible-sounding one from a language model.
+![The host's view of an escalated conversation. A visitor asks in French about August availability and bringing a dog; Arthur passes the question on, and the host answers with the open dates.](/images/arthur002.png "A booking question Arthur didn't try to answer.")
 
-**What happens after launch, not before.** The failure modes that matter aren't the ones you catch in testing — they're 429 rate limits and 503s from the LLM provider at 9pm on a Saturday when your dashboard isn't open. I added a small "Arthur health" panel to my own admin view: call volume, error rate over the last 24 hours, whether context caching is currently healthy. It's not glamorous, but it's the difference between finding out about an outage from a guest's angry text and finding out from a dashboard.
+A couple of weeks ago I did a live demo for a friend, no script, just "here, ask it something." He typed: *"What time is checkout?"*
 
-**Escalation, as a first-class feature, not a fallback.** The instinct is to treat "I don't know" as a failure state. I built it as the opposite — a designed path. Certain topics (safety, money, anything emotionally loaded) skip the AI entirely and go straight to me, with the guest told plainly that a human is now looking at this. Trust is the actual product here, and trust survives an AI that says "let me get my host" far better than one that guesses.
+I stress-tested harder in that half-second than in any QA I'd done. Would it escalate on something that trivial? Would it hedge? Would it just... not answer?
 
-![arthur-escalation](/images/arthur002.png "the host-side dashboard showing an escalated conversation with the transferred badge, next to the admin health panel")
+Two seconds later: *"Checkout is before 11am."*
 
-## Two seconds, in front of a friend
+Short. Correct. No caveat, no "let me check with the host." Pulled straight from the chalet's own page.
 
-I did a live demo for a friend a couple of weeks ago, no script, just "here, ask it something." He typed: *"When's the check-in?"*
+![Arthur answering an anonymous visitor's "What time is checkout": "Le départ est avant 11h00."](/images/arthur003.png "Two seconds later, the answer.")
 
-I will admit I stress-tested harder in that half-second than in any of my own QA. Would it escalate on something that trivial? Would it hedge? Would it just... not answer?
-
-Two seconds later: *"Check-in is 11am."*
-
-Short. Correct. No hallucinated caveat, no "let me check with the host," no personality performance. Just the actual answer, pulled straight from the property's own check-in page. That's the whole bet: not that AI is impressive, but that it's *boring* in exactly the right way.
-
-![arthur-simple](/images/arthur003.png "When is the check-in - clean chat")
+Then I thought about what it took to get that answer back in two seconds. The price comes from a rate table. Money, safety and complaints never reach the model. When the model goes down, a dashboard tells me, not a guest. Most of what makes Arthur safe isn't Arthur.
 
 ---
 

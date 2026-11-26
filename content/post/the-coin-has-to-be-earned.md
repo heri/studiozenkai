@@ -2,6 +2,7 @@
 date = "2026-08-01T08:00:00-04:00"
 title = "The Coin Has to Be Earned"
 tags = ['personal', 'family', 'parenting', 'mychallengecoin']
+draft = true
 +++
 
 When I was a kid in Madagascar, physical education was standing in rows with wooden rifles. Straight, left, right, up, down. Shout. Repeat. Real achievement was rare, and when it happened, it happened without ceremony.

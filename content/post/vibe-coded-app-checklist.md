@@ -18,33 +18,29 @@ It started with one workflow. A team of junior accountants spent their time keyi
 
 The finance director watched that happen and drew the obvious conclusion: if AI could help build that, what else could it build? So he bet fully on AI. He created a Claude account, described what he needed, and kept going. Purchase orders, approvals, vendors, reports. Every evening, a little more.
 
-And it worked. That is the important part. It did what it was supposed to do, on his work PC, with his excel sheets, and looked like any other B2B Saas.
-
-This illusion of "supposed" is also the problem.
-
-## Not the same as ready.
+And it worked. That is the important part. It did what it was supposed to do, on his work PC, with his Excel sheets, and looked like any other B2B SaaS.
 
 An app built with Lovable, Replit, Bolt, Cursor or Claude Code is built to prove an idea. It answers one question: *can this work?* And the answer, more and more often, is yes.
 
-When making the application available to staff i.e. **production**, there are different questions:
+Putting it in front of staff, in **production**, asks different questions:
 
 * Can it survive real people who click the wrong button?
 * Can it survive real data, not just the fifty test rows?
 * Can it survive real mistakes, including the one that deletes the wrong record?
 * Can it survive the builder going on vacation?
 
-AI coding tools are very good at the first question. They rarely volunteer answers to the others, because nobody asked. You prompt for a purchase order screen, you get a purchase order screen. You don't get a backup strategy, an audit log, or an alert that wakes someone up when the server falls over. Like ordering a car and receiving a beautiful engine on the driveway: impressive, runs great, no brakes.
+AI coding tools are very good at the first question. They rarely volunteer answers to the others, because nobody asked. You prompt for a purchase order screen, you get a purchase order screen. You don't get a backup strategy, an audit log, or an alert that wakes someone up when the server falls over.
 
 ## Is vibe code safe for production?
 
-It can be. I build with AI tools every day, and I would not go back. Internal tools and early products built this way can be run safely in production. The risk is not the AI. The risk is skipping the boring layer around the app.
+It can be. I build with AI tools every day, and I would not go back.
 
 The numbers say most teams skip it:
 
 * Researchers who audited 200 deployed AI-built apps found that [91% had at least one security vulnerability](https://arxiv.org/abs/2606.23130), and about two thirds of those vulnerabilities were rated critical or high.
 * In [Retool's State of AI Governance survey](https://retool.com/blog/vibe-coding-risks) of 307 CTOs, CIOs and CISOs, only 5% were very confident they could see every internal tool running in production. 44% had no clear default for who is accountable when an AI-built tool causes an incident.
 
-Read that second one again. In almost half of companies, when the weekend app breaks, nobody knows whose problem it is.
+In 44% of those companies, nobody had decided whose problem it is when the weekend app breaks.
 
 ## The vibe-coded app checklist
 
@@ -54,15 +50,15 @@ Here are the twelve questions I ask before a team depends on an app, AI-built or
 
 ### Who can get in
 
-**1. Do people sign in with their own account, not a shared password?** Single sign-on through Google Workspace/Microsoft or with 2FA means that when someone leaves, you cut their access in one place. A shared password on a sticky note means the intern from 2024 still has the keys.
+**1. Do people sign in with their own account, not a shared password?** Single sign-on through Google Workspace or Microsoft 365 or with 2FA means that when someone leaves, you cut their access in one place. A shared password on a sticky note means the intern from 2024 still has the keys.
 
-**2. Do people only see and change what their role allows?** AI tools happily build an admin screen. They are less eager to check, on the server, that the person calling it is actually an admin. Hiding a button in the interface is not security. It is decoration.
+**2. Do people only see and change what their role allows?** AI tools happily build an admin screen. They are less eager to check, on the server, that the person calling it is actually an admin.
 
 **3. Can you see who changed what, and when?** The day a vendor's banking details change, you will want to know who did it. Without an audit log, the answer is a shrug.
 
 ### Your data
 
-**4. Do backups run automatically, and have you tested restoring one?** A backup you have never restored is a hope, not a backup.
+**4. Do backups run automatically, and have you tested restoring one?** Most teams find out on the day they need it.
 
 **5. Are passwords and API keys kept out of the code and encrypted?** Secrets belong in your hosting provider's environment settings, not in the repository and never in the browser.
 
@@ -72,9 +68,9 @@ Here are the twelve questions I ask before a team depends on an app, AI-built or
 
 **7. Does it run on a proper server, tried with your real data volume?** Fast with fifty rows, slow with fifty thousand. The slow pages and timeouts tend to show up the same week everyone starts relying on the app. Monday morning, 9am, whole team logs in.
 
-**8. Do you find out it's down before your users tell you?** An uptime monitor costs almost nothing. Related question: do you know which are the top 10 most time consuming endpoints?
+**8. Do you find out it's down before your users tell you?** An uptime monitor costs almost nothing. Bonus: do you know your ten slowest endpoints?
 
-**9. Are errors recorded somewhere you can search?** "It didn't work" is not a bug report. An error tracker turns it into a line number.
+**9. Are errors recorded somewhere you can search?** An error tracker turns "it didn't work" into a line number.
 
 ### When it changes
 
@@ -86,7 +82,7 @@ Here are the twelve questions I ask before a team depends on an app, AI-built or
 
 ## How did you score?
 
-* **0 to 4:** Normal for an app built to prove an idea. Not ready for real users yet. Start with sign-in, backups and secrets.
+* **0 to 4:** Normal for a first version. Not ready for real users yet. Start with sign-in, backups and secrets.
 * **5 to 8:** The foundations are there. The missing pieces are usually the ones that hurt when something goes wrong.
 * **9 to 11:** Nearly there. A short review would confirm the details.
 * **12:** Production-grade. Now keep it that way as you and your AI tools keep changing it.
@@ -95,16 +91,20 @@ You can also [take the checklist interactively](https://studiozenkai.com/vibe-co
 
 ## Rewrite or fix?
 
-Most teams expect the verdict to be "throw it away and start over." In my experience, that is rarely the right call. Most AI-built apps have a sound core and a missing layer around it: permissions, backups, monitoring, tests, documentation. You add the layer. You keep the app, and the way your team built it.
+Most teams expect the verdict to be "throw it away and start over." Most AI-built apps have a sound core and a missing layer around it: permissions, backups, monitoring, tests, documentation. You add the layer. You keep the app, and the way your team built it.
 
 A rebuild only makes sense when fixing would cost more. When that happens, it should come with numbers, not a feeling.
 
-## So what happened to the finance director?
+## What his app was missing
 
 The app was good. What it needed was the part nobody prompts for: who can log in, where the data lives, what happens when something breaks, and who picks up the phone. That's the gap between "it works on my laptop" and "the company runs on it."
 
-It is also exactly the gap I now help teams close. I review vibe-coded apps against this immediate checklist, plus additional details depending on the domain, write a plain-language report on what's risky and what can wait, fix the gaps, and look after the app afterwards. The work happens in your own GitHub and hosting accounts. The code stays yours.
+Nobody depends on an app that doesn't work. His worked. That was the problem.
 
-One honest caveat: alongside my [own projects](https://studiozenkai.com/projects/), I take on two clients at a time, so each gets dedicated time.
+---
+
+That gap is what I now help teams close. I review vibe-coded apps against this checklist, plus what the domain needs, write a plain-language report on what's risky and what can wait, fix the gaps, and look after the app afterwards. The work happens in your own GitHub and hosting accounts. The code stays yours.
+
+Alongside my [own projects](https://studiozenkai.com/projects/), I take two clients at a time.
 
 If your team built something that is starting to matter, [tell me what you built](https://studiozenkai.com/vibe-coded-to-production-ready/).

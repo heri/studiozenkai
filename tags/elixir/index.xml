@@ -9,11 +9,11 @@
     <lastBuildDate>Tue, 21 Jul 2026 09:00:00 -0400</lastBuildDate>
     <atom:link href="https://studiozenkai.com/tags/elixir/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Teaching an AI to Run My Chalet While I&#39;m at the Beach</title>
+      <title>Arthur Knows the Wifi Password</title>
       <link>https://studiozenkai.com/post/castoros-ai-butler-arthur/</link>
       <pubDate>Tue, 21 Jul 2026 09:00:00 -0400</pubDate>
       <guid>https://studiozenkai.com/post/castoros-ai-butler-arthur/</guid>
-      <description>&lt;p&gt;&lt;a href=&#34;https://castoros.app&#34;&gt;CastorOS&lt;/a&gt; is the platform I&amp;rsquo;ve been building to automate the boring, repetitive parts of running an Airbnb: door codes, thermostats, guest messages, the works. The big idea is simple: you should be able to go off-grid for a weekend, phone dead, no bars, and not worry that a guest is standing at your door with no idea how to get in.&lt;/p&gt;</description>
+      <description>&lt;p&gt;11pm, on my phone, in bed. A guest wants the wifi password. Again. I&amp;rsquo;ve hosted &lt;a href=&#34;https://studiozenkai.com/post/airbnb-vacation-home/&#34;&gt;my own chalet&lt;/a&gt; for six years, and somewhere in year two I noticed something obvious in hindsight: guests almost never ask anything new.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

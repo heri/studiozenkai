@@ -18,7 +18,7 @@ Our trip failed early, with Air Canada canceling our YUL → YVR → KIX flight 
 
 Our first steps stumbled into immigration forms not far from what you fill out entering Nicaragua. Our plan covered four different hotels, which didn't fit the form. Japanese like being exact. I had printed our plans on three sheets: exact timeline, tips, contingencies. I hadn't planned for this. Outside customs, we couldn't find the Yamato luggage delivery service either. This was not going well.
 
-Things got better at Osaka station and Daimaru mall. A life-sized Mario. Long lines of Pokémon card buyers. A One Piece store. Pins, toys, gadgets. The kids loved it. I found it excessive. That tension, admiration and overload simultaneously, turned out to be the pattern for the whole trip.
+Things got better at Osaka Station and Daimaru mall. A life-sized Mario. Long lines of Pokémon card buyers. A One Piece store. Pins, toys, gadgets. The kids loved it. I found it excessive. That tension, admiration and overload simultaneously, turned out to be the pattern for the whole trip.
 
 **The Machine**
 
@@ -34,7 +34,7 @@ These observations carried through cuisine, historic landmarks, transit, hospita
 
 Was it all positive? Unfortunately not.
 
-In Kyoto, the kids liked to wake up early, then play and jump on beds, as kids do. A neighbor started violently banging the wall. Hotel staff came to ask us to control the children, they said a customer complained. Later that day, after visiting Kyoto landmarks, we found a note from the neighbor saying they couldn't sleep and please stop making noise.
+In Kyoto, the kids liked to wake up early, then play and jump on beds, as kids do. A neighbor started violently banging the wall. Hotel staff came to ask us to control the children. A customer had complained. Later that day, after visiting Kyoto landmarks, we found a note from the neighbor saying they couldn't sleep and please stop making noise.
 
 I thought this was an aggressive move. Kids are kids. You cannot ask them to stop playing for the duration of a trip.
 
@@ -48,4 +48,4 @@ If kids can't play outside, and kids can't play in their room, where can they pl
 
 ---
 
-*PS: The Japanese Disembarkation Card for Foreigners only requires the intended primary address, usually the very first hotel night. The form design is tight and misleadingly implies one needs to inventory your whole itinerary.*
+*PS: The Japanese Disembarkation Card for Foreigners only requires the intended primary address, usually the very first hotel night. The form design is tight and misleadingly implies you need to inventory your whole itinerary.*

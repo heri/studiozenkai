@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 400" role="img" aria-label="St Laurent AI logo, a white shield on a blue tile">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#16285a"/>
+      <stop offset="1" stop-color="#070b14"/>
+    </radialGradient>
+  </defs>
+  <rect width="750" height="400" fill="url(#g)"/>
+  <g transform="translate(311 92) scale(4)">
+    <rect width="32" height="32" rx="8" fill="#3d7bff"/>
+    <path d="M16 6l8 3v6c0 5-3.4 9.2-8 11-4.6-1.8-8-6-8-11V9z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/>
+    <circle cx="16" cy="15" r="2.6" fill="#fff"/>
+  </g>
+  <text x="375" y="300" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#e9eef8" letter-spacing="-0.5">St Laurent AI</text>
+  <text x="375" y="336" text-anchor="middle" font-family="Menlo, monospace" font-size="15" fill="#41d99b" letter-spacing="2">SOVEREIGN AI · MONTRÉAL</text>
+</svg>

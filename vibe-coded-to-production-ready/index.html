@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Vibe-Coded App Audit &amp; Production Readiness · Studio Zenkai</title>
-<meta name="description" content="Built an app with Lovable, Bolt, Replit, Cursor or Claude Code? I make vibe-coded apps safe for your team and customers: audits, hardening, ongoing care.">
+<title>AI Onboarding for Business Teams &amp; Vibe-Coded App Audits · Studio Zenkai</title>
+<meta name="description" content="Hands-on AI onboarding for business teams, tools built with you, and production audits for vibe-coded apps. Works with Claude, ChatGPT, Gemini, Copilot, Lovable, Cursor and the rest.">
 <link rel="canonical" href="https://studiozenkai.com/vibe-coded-to-production-ready/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Studio Zenkai">
 <meta property="og:url" content="https://studiozenkai.com/vibe-coded-to-production-ready/">
-<meta property="og:title" content="Your team's vibe-coded app works. Is it ready for production?">
-<meta property="og:description" content="Production-readiness audits, hardening and ongoing care for AI-built apps, by Heri Rakotomalala.">
-<meta property="og:image" content="https://studiozenkai.com/vibe-coded-to-production-ready/og.png">
+<meta property="og:title" content="Put AI to work in your business, safely">
+<meta property="og:description" content="AI onboarding, tools built with your team, and production-readiness audits for AI-built apps, by Heri Rakotomalala.">
+<meta property="og:image" content="https://studiozenkai.com/vibe-coded-to-production-ready/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Your team's vibe-coded app works. Is it ready for production? Studio Zenkai">
+<meta property="og:image:alt" content="Put AI to work in your business, safely. AI onboarding, tools and production readiness by Studio Zenkai">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@heri">
 <style>
@@ -106,6 +106,14 @@ main{max-width:52rem;margin:0 auto;padding:1.25rem 16px 3rem;display:grid;gap:.7
 .story p{font-size:1.02rem}
 .story p:first-child{color:var(--ink)}
 .quote{border-left:3px solid var(--line);padding-left:1rem;color:var(--muted)}
+
+/* paths */
+.paths{display:grid;grid-template-columns:1fr;gap:1rem;margin-top:1rem}
+@media (min-width:640px){.paths{grid-template-columns:1fr 1fr}}
+.path{border:1px solid var(--line);border-radius:8px;padding:1rem;display:flex;flex-direction:column}
+.path .k{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin-bottom:.35rem}
+.path p{font-size:.95rem;line-height:1.55;flex:1}
+.offers ul.inc{margin:0 0 .9rem;padding-left:1.1rem;font-size:.95rem}
 
 /* risks */
 .risks{display:grid;grid-template-columns:1fr;gap:1rem;margin-top:1rem}
@@ -199,10 +207,10 @@ footer a{font-weight:600}
   {
    "@type": "ProfessionalService",
    "@id": "https://studiozenkai.com/vibe-coded-to-production-ready/#service",
-   "name": "Vibe-coded app audit and production readiness",
+   "name": "AI onboarding, tools and production readiness",
    "url": "https://studiozenkai.com/vibe-coded-to-production-ready/",
-   "description": "Production-readiness audits, hardening and ongoing care for apps built with AI tools such as Lovable, Bolt, Replit, Cursor and Claude Code.",
-   "image": "https://studiozenkai.com/vibe-coded-to-production-ready/og.png",
+   "description": "Hands-on AI onboarding and workshops for business teams, tools built with them, production-readiness audits and hardening for AI-built apps, and a monthly AI retainer. Works with Claude, ChatGPT, Gemini, Microsoft Copilot, Lovable, Bolt, Replit, Cursor and Claude Code.",
+   "image": "https://studiozenkai.com/vibe-coded-to-production-ready/share.png",
    "areaServed": [
     {
      "@type": "Country",
@@ -251,17 +259,17 @@ footer a{font-weight:600}
      },
      {
       "@type": "Offer",
-      "name": "Ongoing care: side project",
+      "name": "AI retainer: getting started",
       "price": "2000",
       "priceCurrency": "USD",
-      "description": "Starting price per month. Reply by the next business day, up to 8 hours a month."
+      "description": "Starting price per month. Onboarding, best practices, tools built with your team and security reviews. Up to 8 hours a month, reply by the next business day."
      },
      {
       "@type": "Offer",
-      "name": "Ongoing care: critical application",
+      "name": "AI retainer: whole team",
       "price": "4000",
       "priceCurrency": "USD",
-      "description": "Starting price per month. Reply within 4 business hours, up to 20 hours a month."
+      "description": "Starting price per month. Onboarding, best practices, tools built with your team and security reviews. Up to 20 hours a month, reply within 4 business hours."
      }
     ]
    }
@@ -270,6 +278,30 @@ footer a{font-weight:600}
    "@type": "FAQPage",
    "@id": "https://studiozenkai.com/vibe-coded-to-production-ready/#faq",
    "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "I've never used an AI agent. Is this for me?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, especially. You don't need to be technical. You need to know your business, and you already do. We start with a task from your own week, not a demo, and work through it together until you can do the next one alone. Most of what makes AI useful is knowing what to ask for and recognizing a wrong answer, and that comes from experience in the business, not from code."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will AI replace my team?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Some tasks, yes: the integration I built that moved purchasing data into Sage 50 did the work of five junior accountants. But the people who know the business become more valuable, not less. Someone still has to decide what to build, check that it's right, and own the result. I help your team become those people."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is our customer data safe in these tools?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the plan, the settings and what people paste into them, which is why the ground rules come first. Most AI vendors offer business plans that don't train on your data, but a personal account on a work laptop is a different story. We decide together which data can go where, in line with Quebec's Law 25, Canada's PIPEDA and California's CCPA, and I check the tools your team has already built."
+     }
+    },
     {
      "@type": "Question",
      "name": "Our app is half-built and stuck. Can you help?",
@@ -312,10 +344,10 @@ footer a{font-weight:600}
     },
     {
      "@type": "Question",
-     "name": "Do you work with apps built in Lovable, Replit, Bolt, Cursor or Claude Code?",
+     "name": "Which AI tools do you work with?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. I work on apps built with Lovable, Bolt, Replit, v0, Cursor, Claude Code and GitHub Copilot, in Python, TypeScript, Elixir and Ruby, with the usual databases and cloud hosts. If I'm not the right fit, I'll say so on the first call."
+      "text": "Whichever your team already uses. For everyday work: Claude, ChatGPT, Gemini and Microsoft Copilot. For building apps: Lovable, Bolt, Replit, v0, Cursor, Claude Code and GitHub Copilot, in Python, TypeScript, Elixir and Ruby, with the usual databases and cloud hosts. I'm not tied to one vendor. If I'm not the right fit, I'll say so on the first call."
      }
     },
     {
@@ -345,7 +377,7 @@ footer a{font-weight:600}
 <header class="topbar">
   <div class="in">
     <a class="brand" href="https://studiozenkai.com/">Studio Zenkai</a>
-    <nav aria-label="Page sections"><a href="#check">Checklist</a><a href="#offers">Services</a><a href="#about">About</a><a href="#faq">FAQ</a></nav>
+    <nav aria-label="Page sections"><a href="#start">Where to start</a><a href="#offers">Services</a><a href="#check">Checklist</a><a href="#faq">FAQ</a></nav>
     <a class="btn primary" href="https://cal.com/heri-rakotomalala/20min">Book a call</a>
   </div>
 </header>
@@ -357,16 +389,35 @@ footer a{font-weight:600}
   <div class="body">
     <div class="who">
       <img src="heri.jpg" width="450" height="450" alt="Heri Rakotomalala">
-      <div><b>Heri Rakotomalala</b><span>Software engineer · Production readiness for AI-built apps · Quebec, Canada</span></div>
+      <div><b>Heri Rakotomalala</b><span>Software engineer · AI onboarding and production readiness · Quebec, Canada</span></div>
     </div>
-    <span class="eyebrow">Vibe code audits, hardening and ongoing care</span>
-    <h1>Your team's vibe-coded app works. Is it ready for production?</h1>
-    <p class="lede">Someone on your team built a useful app with Lovable, Replit, Bolt, Cursor or Claude Code. Maybe it was you. Before employees or customers depend on it, it needs three things AI tools rarely provide: security, room to grow, and someone accountable for keeping it running. I'm a software engineer with 13 years of production experience. I find what's missing, fix what matters, and look after it.</p>
+    <span class="eyebrow">AI onboarding, tools and production readiness</span>
+    <h1>Put AI to work in your business, safely.</h1>
+    <p class="lede">Some people on your team are already building with AI, often with customer data, and without knowing what happens under the hood. Others haven't started, and they don't see how a chat window could replace a team of engineers. I work with both. Together we use AI to reach new customers, launch an ad campaign, or build a tool your team can keep using on its own. I also make sure what gets built is secure.</p>
+    <p>Claude, ChatGPT, Gemini, Copilot or whatever your team already uses: I'm not tied to one AI vendor. I'm a software engineer with 13 years of production experience.</p>
     <div class="btns">
       <a class="btn primary" href="https://cal.com/heri-rakotomalala/20min">Book a 20-minute call</a>
-      <a class="btn" href="#check">Check your app first</a>
+      <a class="btn" href="#start">Where to start</a>
     </div>
     <p class="spots"><i aria-hidden="true"></i>I take on two clients at a time. Both spots are open.</p>
+  </div>
+</section>
+
+<section class="card" id="start" aria-labelledby="start-h">
+  <h2 id="start-h">Two kinds of teams call me</h2>
+  <div class="paths">
+    <div class="path">
+      <span class="k">Not sure where to start</span>
+      <h3>You know the business by heart</h3>
+      <p>You know the customers, the margins, and why things are done the way they are. That knowledge is what makes AI useful, and it's the part no tool can supply. A chat window won't replace your engineers. It lets the people who know the business do work that used to wait weeks in someone's queue. I sit with you and your team on your real work until using an AI agent feels as ordinary as email.</p>
+      <a href="#onboarding">AI onboarding →</a>
+    </div>
+    <div class="path">
+      <span class="k">Already building</span>
+      <h3>Someone built something that works</h3>
+      <p>A manager built a dashboard over a weekend. A junior wired the CRM to a chatbot. It's useful, and now it holds customer data, and nobody is sure who can see it, where it's backed up, or who fixes it when it breaks. I check it against a 12-point production checklist, fix what matters, and look after it.</p>
+      <a href="#check">Check your app →</a>
+    </div>
   </div>
 </section>
 
@@ -464,15 +515,23 @@ footer a{font-weight:600}
 </section>
 
 <section class="card" id="offers" aria-labelledby="offers-h">
-  <h2 id="offers-h">Vibe code audit, hardening and ongoing care</h2>
-  <p class="sub" style="margin-bottom:0">Every engagement starts with the audit. You decide what happens next.</p>
+  <h2 id="offers-h">AI onboarding, tools, audits and a monthly retainer</h2>
+  <p class="sub" style="margin-bottom:0">Start wherever your team is. The retainer brings it all together.</p>
   <div class="avail">
     <i aria-hidden="true"></i>
     <p><strong>Two clients at a time.</strong> Alongside my <a href="https://studiozenkai.com/projects/">own projects</a>, I take on two clients at a time, and each gets dedicated time. Right now, both spots are open.</p>
   </div>
   <ol class="offers">
-    <li><div><h3>Production-readiness audit</h3>
-      <p>I review your app's code, hosting and data handling against the checklist above, plus the details it doesn't cover. You get a written report in plain language: what's risky, what can wait, and what it would take to fix.</p>
+    <li id="onboarding"><div><h3>AI onboarding and workshops</h3>
+      <p>For teams that haven't started, or started without a plan. We work on your real tasks, not a demo: a sales manager drafting a campaign for a new customer segment, a director turning a spreadsheet into a tool, an executive asking a year of sales data a plain-language question.</p>
+      <p>Your team also leaves with ground rules: which AI tools and accounts to use, which data never goes into them, and what gets reviewed before it reaches a customer. I recommend tools based on your data and the accounts you already have, whether that's Microsoft 365, Google Workspace or something else.</p>
+      <div class="price">Included in the retainer. A one-off workshop for your team can be scoped on the call.</div></div></li>
+    <li><div><h3>Tools built with your team</h3>
+      <p>You might want to reach new customers, launch an ad campaign, or build a tool your team can keep using on its own. I build it with the person who will own it, so they understand it and can change it after I'm gone.</p>
+      <p>All the work happens in your own accounts. The code and the data are yours, not mine.</p>
+      <div class="price">Fixed price per milestone, or part of the retainer</div></div></li>
+    <li><div><h3>Production-readiness audit and hardening</h3>
+      <p>For something your team already built. I review the app's code, hosting and data handling against the checklist above, plus the details it doesn't cover. You get a written report in plain language: what's risky, what can wait, and what it would take to fix.</p>
       <figure class="sample">
         <a href="sample-audit.jpg"><img src="sample-audit.jpg" width="1488" height="1312" loading="lazy" alt="A page from an audit report on a family activity app. It scores 2 of 12 checklist items met, 4 partly met and 6 not met. Finding 1, critical: family photos can be downloaded by anyone, because they are stored at numbered addresses with no sign-in. How likely: high. Fix: random file names served only to signed-in family members, about 1 to 2 days."></a>
         <figcaption>A page from a real audit. Identifying details removed.</figcaption>
@@ -481,17 +540,21 @@ footer a{font-weight:600}
         <div class="tier"><h4>Side project</h4><div class="amount">$2,000 USD</div><ul><li>Report in 2 business days</li></ul><p>For side projects and internal tools getting ready for real users.</p></div>
         <div class="tier"><h4>Critical application</h4><div class="amount">$4,000 USD</div><ul><li>Report in 4 business days</li></ul><p>For apps that handle sensitive customer data or need to scale to millions of requests a day.</p></div>
       </div>
-      <div class="price">Fixed price, agreed before I start. If you go ahead with hardening, the audit fee is credited toward it.</div></div></li>
-    <li><div><h3>Hardening</h3>
-      <p>I fix the gaps from the audit: sign-in and permissions, backups, monitoring, secure hosting, tests. I keep your app and the way you built it. This isn't a rewrite unless you ask for one.</p>
-      <p>All the work happens in your own GitHub and hosting accounts. The code is yours, not mine.</p>
-      <div class="price">Scoped from the audit, fixed price per milestone</div></div></li>
-    <li><div><h3>Ongoing care</h3>
-      <p>A monthly retainer: I watch the alerts, apply updates, review the changes you and your AI tools make, and answer the "is this safe?" questions as they come up.</p>
-      <p>More importantly, I tell you about problems before they happen. Security gaps, an app that will slow down as your team grows, code that will be hard to change next year: you hear it from me first, with a plan, instead of reading about your app on the front page of the New York Times.</p>
+      <div class="price">Fixed price, agreed before I start. If you go ahead with hardening, the audit fee is credited toward it.</div>
+      <p style="margin-top:.9rem">Hardening then fixes the gaps: sign-in and permissions, backups, monitoring, secure hosting, tests. I keep your app and the way you built it. This isn't a rewrite unless you ask for one.</p>
+      <div class="price">Hardening is scoped from the audit, fixed price per milestone</div></div></li>
+    <li><div><h3>The AI retainer</h3>
+      <p>One monthly fee, one person who knows your business and your tools. With the retainer, I:</p>
+      <ul class="inc">
+        <li>onboard your team, then each new person who joins</li>
+        <li>set and update the best practices: tools, accounts, data rules, reviews</li>
+        <li>build tools with you, and review the ones your team builds with AI</li>
+        <li>keep it all secure: alerts, updates, and an answer to every "is this safe?" question</li>
+      </ul>
+      <p>More importantly, I tell you about problems before they happen. A security gap, an app that will slow down as your team grows, a tool nobody else could fix: you hear it from me first, with a plan, not from a customer.</p>
       <div class="tiers">
-        <div class="tier"><h4>Side project</h4><div class="amount">From $2,000 USD <small>/ month</small></div><ul><li>Reply by the next business day</li><li>Up to 8 hours a month</li></ul><p>For side projects going to the next level, from 0 to 50 customers.</p></div>
-        <div class="tier"><h4>Critical application</h4><div class="amount">From $4,000 USD <small>/ month</small></div><ul><li>Reply within 4 business hours</li><li>Up to 20 hours a month</li></ul><p>For critical apps that handle sensitive customer data and need regular audits and more.</p></div>
+        <div class="tier"><h4>Getting started</h4><div class="amount">From $2,000 USD <small>/ month</small></div><ul><li>Up to 8 hours a month</li><li>Reply by the next business day</li></ul><p>For a small team taking its first steps with AI, or one app with up to 50 customers.</p></div>
+        <div class="tier"><h4>Whole team</h4><div class="amount">From $4,000 USD <small>/ month</small></div><ul><li>Up to 20 hours a month</li><li>Reply within 4 business hours</li></ul><p>For teams bringing AI into several departments, or apps that handle sensitive customer data.</p></div>
       </div>
       <div class="price">Cancel any time</div></div></li>
   </ol>
@@ -504,7 +567,7 @@ footer a{font-weight:600}
     <div>
       <p class="name">Heri Rakotomalala</p>
       <p class="title">Software engineer · Quebec, Canada · English and French</p>
-      <p>I work with clients across Canada and the US. I've spent 13 years keeping business-critical systems running, including a trading platform for private-company shares and the core operations system of Playground, Canada's biggest venue of its kind. I build with AI tools every day, so I know what they do well and where they quietly cut corners.</p>
+      <p>I work with clients across Canada and the US. I've spent 13 years keeping business-critical systems running, including a trading platform for private-company shares and the core operations system of Playground, Canada's biggest venue of its kind. I build with AI tools every day, so I know what they do well and where they quietly cut corners, and I enjoy showing people who know their business far better than I do how to make these tools work for them.</p>
       <p style="margin-bottom:0">In 2012 I co-organized Montreal's first Startup Weekend, where teams built a company in 54 hours. I told <a href="https://www.lapresse.ca/techno/internet/201201/26/01-4489732-une-fin-de-semaine-de-startups-a-montreal.php">La Presse</a> that only about 30% of Startup Weekend projects are still running six months later. AI tools have made the weekend part easy. The six months after it are still the hard part.</p>
     </div>
   </div>
@@ -518,6 +581,12 @@ footer a{font-weight:600}
 
 <section class="card" id="faq" aria-labelledby="faq-h">
   <h2 id="faq-h">Frequently asked questions</h2>
+  <details><summary>I've never used an AI agent. Is this for me?</summary>
+    <p>Yes, especially. You don't need to be technical. You need to know your business, and you already do. We start with a task from your own week, not a demo, and work through it together until you can do the next one alone. Most of what makes AI useful is knowing what to ask for and recognizing a wrong answer, and that comes from experience in the business, not from code.</p></details>
+  <details><summary>Will AI replace my team?</summary>
+    <p>Some tasks, yes: the integration I built that moved purchasing data into Sage 50 did the work of five junior accountants. But the people who know the business become more valuable, not less. Someone still has to decide what to build, check that it's right, and own the result. I help your team become those people.</p></details>
+  <details><summary>Is our customer data safe in these tools?</summary>
+    <p>It depends on the plan, the settings and what people paste into them, which is why the ground rules come first. Most AI vendors offer business plans that don't train on your data, but a personal account on a work laptop is a different story. We decide together which data can go where, in line with Quebec's Law 25, Canada's PIPEDA and California's CCPA, and I check the tools your team has already built.</p></details>
   <details><summary>Our app is half-built and stuck. Can you help?</summary>
     <p>Yes. Stuck usually looks like one of a few things: a bug the AI keeps "fixing" without fixing, a new feature that breaks two old ones, a deployment that won't work, or code nobody on the team can follow anymore. The audit tells you what is actually blocking you and what to do first. Hardening then gets you unstuck: I fix the blockers in your own code and accounts, and leave the app in a state your team can keep building on.</p></details>
   <details><summary>Is vibe coding safe for production?</summary>
@@ -528,8 +597,8 @@ footer a{font-weight:600}
     <p>Rarely. In my experience, most AI-built apps have a sound core and a missing layer around it. I'll only recommend a rebuild if fixing would cost more, and I'll show you the numbers.</p></details>
   <details><summary>I'm not technical. Will I understand the report?</summary>
     <p>Yes. It's written for the person who owns the risk, not for engineers. Each finding says what could happen, how likely it is, and what fixing it costs.</p></details>
-  <details><summary>Do you work with apps built in Lovable, Replit, Bolt, Cursor or Claude Code?</summary>
-    <p>Yes. I work on apps built with Lovable, Bolt, Replit, v0, Cursor, Claude Code and GitHub Copilot, in Python, TypeScript, Elixir and Ruby, with the usual databases and cloud hosts. If I'm not the right fit, I'll say so on the first call.</p></details>
+  <details><summary>Which AI tools do you work with?</summary>
+    <p>Whichever your team already uses. For everyday work: Claude, ChatGPT, Gemini and Microsoft Copilot. For building apps: Lovable, Bolt, Replit, v0, Cursor, Claude Code and GitHub Copilot, in Python, TypeScript, Elixir and Ruby, with the usual databases and cloud hosts. I'm not tied to one vendor. If I'm not the right fit, I'll say so on the first call.</p></details>
   <details><summary>You're one person. What happens when you're away?</summary>
     <p>You work directly with me: no account managers, and no juniors learning on your app. I work Monday to Friday, Eastern time, and I tell you about time off weeks in advance. I won't pick up the phone on December 25, so part of my job is making sure you never need me to: alerts, a written runbook, a tested rollback, and documentation good enough that another engineer could take over tomorrow. That's the last item on the checklist, and I hold my own work to it.</p></details>
   <details><summary>Do you work in French?</summary>
@@ -537,8 +606,8 @@ footer a{font-weight:600}
 </section>
 
 <section class="card final">
-  <h2>Tell me what your team built</h2>
-  <p>Wherever you are in Canada or the US, a short call is enough to know whether an audit makes sense. No preparation needed; just bring the app. I take on two clients at a time, in the order they book.</p>
+  <h2>Tell me where your team is</h2>
+  <p>Maybe nobody has opened an AI tool yet, or maybe someone built an app your customers already use. Wherever you are in Canada or the US, a short call is enough to find the right place to start. No preparation needed. I take on two clients at a time, in the order they book.</p>
   <div class="btns">
     <a class="btn primary" href="https://cal.com/heri-rakotomalala/20min">Book a 20-minute call</a>
   </div>

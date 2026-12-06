@@ -26,7 +26,7 @@ So as you can see, I am comfortable in deep Quebec or France countryside, in a h
 
 ## Software work
 
-I work on diverse open source software projects and also have ongoing [consultancy work, taking vibe-coded apps to production](https://studiozenkai.com/vibe-coded-to-production-ready/): performance, security, and integrating complex systems together. Some of what keeps me busy:
+I work on diverse open source software projects and also have ongoing [consultancy work, onboarding business teams to AI and taking vibe-coded apps to production](https://studiozenkai.com/vibe-coded-to-production-ready/): performance, security, and integrating complex systems together. Some of what keeps me busy:
 
 * **My own products.** [CastorOS](https://castoros.app), a digital butler for chalet owners with an AI concierge named Arthur, and [My Challenge Coin](https://mychallengecoin.app), a family app where kids earn coins for real challenges. Both are on the App Store, built with React Native and TypeScript on Elixir/Phoenix backends.
 * **Speed experiments.** How fast can a JSON API get in [Rust](https://github.com/heri/rust_pure_api), [Crystal](https://github.com/heri/crystal_kemal) or plain Ruby? I benchmark it, then [write up what I find](https://studiozenkai.com/tags/performance/).

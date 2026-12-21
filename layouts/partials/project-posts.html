@@ -1,0 +1,34 @@
+{{- /* "Latest posts" at the bottom of a project card.
+       Params: site (key in data/external.yaml), or posts (slice of content/post file names, newest first) */ -}}
+{{- $format := "Jan 2, 2006" -}}
+<div class="project-posts">
+                            {{- with .site }}
+                            {{- $site := index site.Data.external.sites . }}
+                            {{- $posts := sort (where site.Data.external.posts "site" .) "date" "desc" }}
+                            <h3>Latest posts</h3>
+                            <ul>
+                                {{- range first 3 $posts }}
+                                {{ partial "external-item.html" (dict "post" . "format" $format) }}
+                                {{- end }}
+                            </ul>
+                            {{- if gt (len $posts) 3 }}
+                            <p class="project-more">{{ partial "external-link.html" (dict "text" (printf "All %d posts on %s" (len $posts) $site.domain) "url" $site.blog) }}</p>
+                            {{- end }}
+                            {{- else }}
+                            <h3>Latest post{{ if gt (len .posts) 1 }}s{{ end }}</h3>
+                            <ul>
+                                {{- range .posts }}
+                                {{- with site.GetPage (printf "/post/%s" .) }}
+                                <li>
+                                    <a href="{{ .Permalink }}">{{ .Title }}</a>
+                                    {{- if not .Date.IsZero }}
+                                    <div class="meta">{{ .Date.Format $format }}</div>
+                                    {{- end }}
+                                </li>
+                                {{- else }}{{ errorf "project-posts: no post named %q" . }}
+                                {{- end }}
+                                {{- end }}
+                            </ul>
+                            {{- end }}
+                        </div>
+{{- /* trim */ -}}

@@ -1,0 +1,94 @@
+# Articles published on my other sites.
+# Used by /post/ (every article, mixed in by date) and /projects/ (latest 3 per site).
+# To add an article: add an entry under posts, then run hugo.
+
+sites:
+  stlaurentai:
+    name: StLaurentAI
+    domain: stlaurentai.ca
+    blog: https://stlaurentai.ca/blog/?lang=en
+    icon: images/sites/stlaurentai.svg
+  castoros:
+    name: CastorOS
+    domain: castoros.app
+    blog: https://castoros.app/blog
+    icon: images/sites/castoros.png
+  mychallengecoin:
+    name: My Challenge Coin
+    domain: mychallengecoin.app
+    blog: https://mychallengecoin.app/blog
+    icon: images/sites/mychallengecoin.png
+
+posts:
+  - site: stlaurentai
+    date: "2026-12-21"
+    title: "Reading the label: what 35B, Q4 and LoRA mean, and how open models compare with Claude, Gemini and GPT"
+    url: "https://stlaurentai.ca/blog/reading-the-label/?lang=en"
+  - site: castoros
+    date: "2026-12-21"
+    title: "The AI that welcomes you: where hospitality really stands"
+    url: "https://castoros.app/locale/en?redirect_to=%2Fblog%2Fia-hospitalite-ou-en-est-on"
+  - site: mychallengecoin
+    date: "2026-12-21"
+    title: "How North American Parents Raise Their Kids: Love, Freedom and the Missing Limits"
+    url: "https://mychallengecoin.app/blog/orth-american-parenting-independence-paradox"
+  - site: stlaurentai
+    date: "2026-12-17"
+    title: "A model with a foreign passport: open weights and sovereign AI"
+    url: "https://stlaurentai.ca/blog/open-weights-sovereign-ai/?lang=en"
+  - site: mychallengecoin
+    date: "2026-12-17"
+    title: "How Much Screen Time Is Too Much for Kids? What the Research Says"
+    url: "https://mychallengecoin.app/blog/screen-time-for-kids-what-research-says"
+  - site: mychallengecoin
+    date: "2026-12-15"
+    title: "How East Asian Parents Raise Their Kids: A Guide for Parents Anywhere"
+    url: "https://mychallengecoin.app/blog/east-asian-parenting-china-korea-japan"
+  - site: stlaurentai
+    date: "2026-12-14"
+    title: "Whose law does your data obey?"
+    url: "https://stlaurentai.ca/blog/whose-law-does-your-data-obey/?lang=en"
+  - site: stlaurentai
+    date: "2026-12-13"
+    title: "Why sovereign AI: two worst cases, and what 24 providers and 13 governments say"
+    url: "https://stlaurentai.ca/blog/why-sovereign-ai/?lang=en"
+  - site: castoros
+    date: "2026-12-10"
+    title: "What to Check Before Booking a Chalet Online in Quebec: 4 Risks, 15 Checks"
+    url: "https://castoros.app/locale/en?redirect_to=%2Fblog%2Fquoi-verifier-avant-de-reserver-un-chalet-en-ligne"
+  - site: castoros
+    date: "2026-12-08"
+    title: "How Much Tax on a Quebec Airbnb Chalet? Calculator"
+    url: "https://castoros.app/locale/en?redirect_to=%2Fblog%2Fimpots-chalet-locatif-quebec"
+  - site: stlaurentai
+    date: "2026-12-04"
+    title: "What happens to your prompt: every hop, from your app to our hardware and back"
+    url: "https://stlaurentai.ca/blog/what-happens-to-your-prompt/?lang=en"
+  - site: stlaurentai
+    date: "2026-12-04"
+    title: "Why we build in Québec, in French first"
+    url: "https://stlaurentai.ca/blog/why-quebec-french-first/?lang=en"
+  - site: stlaurentai
+    date: "2026-12-04"
+    title: "Who StLaurentAI is for, and who it isn’t"
+    url: "https://stlaurentai.ca/blog/who-its-for/?lang=en"
+  - site: castoros
+    date: "2026-12-01"
+    title: "Dynamic Pricing for a Quebec Chalet: Seasons, Holidays, Spring Break"
+    url: "https://castoros.app/locale/en?redirect_to=%2Fblog%2Fprix-dynamiques-pour-un-chalet-au-quebec-saisons-fetes-relache"
+  - site: castoros
+    date: "2026-11-24"
+    title: "Airbnb & Short-Term Rental Income Estimator"
+    url: "https://castoros.app/locale/en?redirect_to=%2Fblog%2Festimateur-revenus-airbnb-location-court-terme"
+  - site: castoros
+    date: "2026-11-18"
+    title: "QR Codes for Short-Term Rentals: the Complete Guide, with a Generator to Try"
+    url: "https://castoros.app/locale/en?redirect_to=%2Fblog%2Fcodes-qr-location-court-terme"
+  - site: castoros
+    date: "2026-11-17"
+    title: "Complete Guide: Rules for Chalet Owners in Quebec"
+    url: "https://castoros.app/locale/en?redirect_to=%2Fblog%2Fguide-reglementations-proprietaires-chalets-quebec"
+  - site: castoros
+    date: "2026-11-16"
+    title: "Airbnb vs Direct Booking Fee Calculator"
+    url: "https://castoros.app/locale/en?redirect_to=%2Fblog%2Fcalculateur-frais-airbnb-vs-reservation-directe"

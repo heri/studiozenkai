@@ -1,0 +1,40 @@
+{{- /* Articles: my posts here, plus the ones on my other sites (data/external.yaml), mixed by date. */ -}}
+{{- $items := slice -}}
+{{- range .Site.Data.external.posts -}}
+{{- $items = $items | append (dict "day" .date "ext" .) -}}
+{{- end -}}
+{{- range .Data.Pages -}}
+{{- $items = $items | append (dict "day" (.Date.Format "2006-01-02") "page" .) -}}
+{{- end -}}
+{{- $items = sort $items "day" "desc" -}}
+{{- $years := slice -}}
+{{- range $items }}{{ $years = $years | append (substr .day 0 4) }}{{ end -}}
+    {{ partial "head.html" . }}
+    <body>
+        {{ partial "sidebar.html" . }}
+        {{ partial "external-style.html" . }}
+        <div class="content-wrapper">
+            <div class="content-wrapper__inner">
+                {{- range $year := uniq $years }}
+                <h2>{{ $year }}</h2>
+                <ul id="list">
+                    {{- range $items }}
+                    {{- if eq (substr .day 0 4) $year }}
+                    {{- with .ext }}
+                    {{ partial "external-item.html" (dict "post" . "format" "Mon, Jan 2, 2006") }}
+                    {{- end }}
+                    {{- with .page }}
+                    <li>
+                        <a href="{{ .Permalink }}">{{ .Title }}</a>
+                        <div class="meta">{{ .Date.Format "Mon, Jan 2, 2006" }}</div>
+                    </li>
+                    {{- end }}
+                    {{- end }}
+                    {{- end }}
+                </ul>
+                {{- end }}
+            </div>
+        </div>
+    </body>
+    {{ partial "script.html" .}}
+</html>

@@ -1,0 +1,8 @@
+{{- /* List row for an article on another site. Params: post (entry of data/external.yaml), format (date format) */ -}}
+{{- $site := index site.Data.external.sites .post.site -}}
+<li class="ext-item">
+                        <img class="ext-icon" src="{{ absURL $site.icon }}" alt="" width="26" height="26">
+                        {{ partial "external-link.html" (dict "text" .post.title "url" .post.url) }}
+                        <div class="meta">{{ (time.AsTime .post.date).Format .format }}, on <strong>{{ $site.domain }}</strong></div>
+                    </li>
+{{- /* trim */ -}}

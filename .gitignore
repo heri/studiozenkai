@@ -5,3 +5,5 @@ public/*
 js/jquery.min.js
 
 ._*
+# Claude Code: skills and review runs (the repo is the public site, .nojekyll serves dotfiles)
+.claude/

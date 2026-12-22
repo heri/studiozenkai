@@ -28,36 +28,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2675poirier-202-20261005-duty-repairs@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261019
-TRANSP:TRANSPARENT
-SUMMARY:De service : Réparations
-DESCRIPTION:5 oct. – 18 oct. : Serrure et poignée de la porte principale
- \, ampoules (entrée\, couloirs)\, escalier\, autres petites réparations.
-  Publier ce qui a été réparé (et tout reçu) dans le groupe WhatsApp.\
- n\nEmpêché? Échangez avec une autre unité et notez-le sur le calendrie
- r de l'entrée.\nhttps://studiozenkai.com/2675poirier/?lang=fr
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-202-20261116-duty-bins@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:De service : Bacs
-DESCRIPTION:16 nov. – 29 nov. : Sortir le bac brun (compost) et le bac à
-  ordures à 19 h la veille de la collecte\, les rentrer à 19 h le jour de
-  la collecte. Garder l'espace poubelles propre : aucun sac par terre\, cou
- vercles fermés\, jamais de sacs à côté d'un bac plein. Le recyclage ne
-  fait pas partie de cette tâche : chaque unité s'occupe de son propre ba
- c.\n\nEmpêché? Échangez avec une autre unité et notez-le sur le calend
- rier de l'entrée.\nhttps://studiozenkai.com/2675poirier/?lang=fr
-END:VEVENT
-BEGIN:VEVENT
 UID:2675poirier-202-20261130-duty-front-snow@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -70,7 +42,7 @@ DESCRIPTION:30 nov. – 13 déc. : Après chaque chute de neige : pelleter
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-202-20261214-duty-back-yard@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -82,7 +54,7 @@ DESCRIPTION:14 déc. – 27 déc. : Pas de tâche régulière en hiver. Gar
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-202-20261228-duty-repairs@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20270111
 TRANSP:TRANSPARENT
@@ -94,353 +66,61 @@ DESCRIPTION:28 déc. – 10 janv. : Serrure et poignée de la porte princip
  rier de l'entrée.\nhttps://studiozenkai.com/2675poirier/?lang=fr
 END:VEVENT
 BEGIN:VEVENT
-UID:2675poirier-202-20261005-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261005T190000
-DTEND;TZID=America/Toronto:20261005T191500
-SUMMARY:Sortir votre bac de recyclage
-DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
- de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
- studiozenkai.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sortir votre bac de recyclage
-TRIGGER:-PT30M
-END:VALARM
+UID:2675poirier-202-20270208-duty-bins@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:De service : Bacs
+DESCRIPTION:8 févr. – 21 févr. : Sortir le bac brun (compost) et le bac
+  à ordures à 19 h la veille de la collecte\, les rentrer à 19 h le jour
+  de la collecte. Garder l'espace poubelles propre : aucun sac par terre\, 
+ couvercles fermés\, jamais de sacs à côté d'un bac plein. Le recyclage
+  ne fait pas partie de cette tâche : chaque unité s'occupe de son propre
+  bac.\n\nEmpêché? Échangez avec une autre unité et notez-le sur le cal
+ endrier de l'entrée.\nhttps://studiozenkai.com/2675poirier/?lang=fr
 END:VEVENT
 BEGIN:VEVENT
-UID:2675poirier-202-20261006-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261006T190000
-DTEND;TZID=America/Toronto:20261006T191500
-SUMMARY:Rentrer votre bac de recyclage
-DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
-  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
- /studiozenkai.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rentrer votre bac de recyclage
-TRIGGER:-PT30M
-END:VALARM
+UID:2675poirier-202-20270222-duty-front-snow@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270308
+TRANSP:TRANSPARENT
+SUMMARY:De service : Devant et neige
+DESCRIPTION:22 févr. – 7 mars : Après chaque chute de neige : pelleter 
+ l'entrée et l'escalier\, puis saler. Garder les bacs accessibles les jour
+ s de collecte.\n\nEmpêché? Échangez avec une autre unité et notez-le s
+ ur le calendrier de l'entrée.\nhttps://studiozenkai.com/2675poirier/?lang
+ =fr
 END:VEVENT
 BEGIN:VEVENT
-UID:2675poirier-202-20261012-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261012T190000
-DTEND;TZID=America/Toronto:20261012T191500
-SUMMARY:Sortir votre bac de recyclage
-DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
- de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
- studiozenkai.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sortir votre bac de recyclage
-TRIGGER:-PT30M
-END:VALARM
+UID:2675poirier-202-20270308-duty-back-yard@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270322
+TRANSP:TRANSPARENT
+SUMMARY:De service : Cour arrière
+DESCRIPTION:8 mars – 21 mars : Pas de tâche régulière en hiver. Garder
+  la cour arrière propre.\n\nEmpêché? Échangez avec une autre unité et
+  notez-le sur le calendrier de l'entrée.\nhttps://studiozenkai.com/2675po
+ irier/?lang=fr
 END:VEVENT
 BEGIN:VEVENT
-UID:2675poirier-202-20261013-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261013T190000
-DTEND;TZID=America/Toronto:20261013T191500
-SUMMARY:Rentrer votre bac de recyclage
-DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
-  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
- /studiozenkai.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rentrer votre bac de recyclage
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-202-20261019-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261019T190000
-DTEND;TZID=America/Toronto:20261019T191500
-SUMMARY:Sortir votre bac de recyclage
-DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
- de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
- studiozenkai.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sortir votre bac de recyclage
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-202-20261020-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261020T190000
-DTEND;TZID=America/Toronto:20261020T191500
-SUMMARY:Rentrer votre bac de recyclage
-DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
-  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
- /studiozenkai.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rentrer votre bac de recyclage
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-202-20261026-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261026T190000
-DTEND;TZID=America/Toronto:20261026T191500
-SUMMARY:Sortir votre bac de recyclage
-DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
- de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
- studiozenkai.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sortir votre bac de recyclage
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-202-20261027-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261027T190000
-DTEND;TZID=America/Toronto:20261027T191500
-SUMMARY:Rentrer votre bac de recyclage
-DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
-  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
- /studiozenkai.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rentrer votre bac de recyclage
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-202-20261102-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261102T190000
-DTEND;TZID=America/Toronto:20261102T191500
-SUMMARY:Sortir votre bac de recyclage
-DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
- de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
- studiozenkai.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sortir votre bac de recyclage
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-202-20261103-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261103T190000
-DTEND;TZID=America/Toronto:20261103T191500
-SUMMARY:Rentrer votre bac de recyclage
-DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
-  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
- /studiozenkai.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rentrer votre bac de recyclage
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-202-20261109-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261109T190000
-DTEND;TZID=America/Toronto:20261109T191500
-SUMMARY:Sortir votre bac de recyclage
-DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
- de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
- studiozenkai.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sortir votre bac de recyclage
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-202-20261110-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261110T190000
-DTEND;TZID=America/Toronto:20261110T191500
-SUMMARY:Rentrer votre bac de recyclage
-DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
-  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
- /studiozenkai.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rentrer votre bac de recyclage
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-202-20261116-compost-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261116T190000
-DTEND;TZID=America/Toronto:20261116T191500
-SUMMARY:Sortir le bac brun
-DESCRIPTION:Sortir le bac brun.\nLes bacs peuvent être au bord de la rue d
- e 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://studiozenka
- i.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sortir le bac brun
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-202-20261116-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261116T190000
-DTEND;TZID=America/Toronto:20261116T191500
-SUMMARY:Sortir votre bac de recyclage
-DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
- de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
- studiozenkai.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sortir votre bac de recyclage
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-202-20261117-compost-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261117T190000
-DTEND;TZID=America/Toronto:20261117T191500
-SUMMARY:Rentrer le bac brun
-DESCRIPTION:Rentrer le bac brun.\nLes bacs peuvent être au bord de la rue 
- de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://studiozenk
- ai.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rentrer le bac brun
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-202-20261117-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261117T190000
-DTEND;TZID=America/Toronto:20261117T191500
-SUMMARY:Rentrer votre bac de recyclage
-DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
-  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
- /studiozenkai.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rentrer votre bac de recyclage
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-202-20261123-compost-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261123T190000
-DTEND;TZID=America/Toronto:20261123T191500
-SUMMARY:Sortir le bac brun
-DESCRIPTION:Sortir le bac brun.\nLes bacs peuvent être au bord de la rue d
- e 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://studiozenka
- i.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sortir le bac brun
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-202-20261123-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261123T190000
-DTEND;TZID=America/Toronto:20261123T191500
-SUMMARY:Sortir votre bac de recyclage
-DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
- de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
- studiozenkai.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sortir votre bac de recyclage
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-202-20261124-compost-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261124T190000
-DTEND;TZID=America/Toronto:20261124T191500
-SUMMARY:Rentrer le bac brun
-DESCRIPTION:Rentrer le bac brun.\nLes bacs peuvent être au bord de la rue 
- de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://studiozenk
- ai.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rentrer le bac brun
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-202-20261124-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261124T190000
-DTEND;TZID=America/Toronto:20261124T191500
-SUMMARY:Rentrer votre bac de recyclage
-DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
-  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
- /studiozenkai.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rentrer votre bac de recyclage
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-202-20261126-garbage-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261126T190000
-DTEND;TZID=America/Toronto:20261126T191500
-SUMMARY:Sortir le bac à ordures
-DESCRIPTION:Sortir le bac à ordures.\nLes bacs peuvent être au bord de la
-  rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://studi
- ozenkai.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sortir le bac à ordures
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-202-20261127-garbage-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261127T190000
-DTEND;TZID=America/Toronto:20261127T191500
-SUMMARY:Rentrer le bac à ordures
-DESCRIPTION:Rentrer le bac à ordures.\nLes bacs peuvent être au bord de l
- a rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://stud
- iozenkai.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rentrer le bac à ordures
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-202-20261130-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261130T190000
-DTEND;TZID=America/Toronto:20261130T191500
-SUMMARY:Sortir votre bac de recyclage
-DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
- de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
- studiozenkai.com/2675poirier/?lang=fr
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sortir votre bac de recyclage
-TRIGGER:-PT30M
-END:VALARM
+UID:2675poirier-202-20270322-duty-repairs@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270405
+TRANSP:TRANSPARENT
+SUMMARY:De service : Réparations
+DESCRIPTION:22 mars – 4 avr. : Serrure et poignée de la porte principale
+ \, ampoules (entrée\, couloirs)\, escalier\, autres petites réparations.
+  Publier ce qui a été réparé (et tout reçu) dans le groupe WhatsApp.\
+ n\nEmpêché? Échangez avec une autre unité et notez-le sur le calendrie
+ r de l'entrée.\nhttps://studiozenkai.com/2675poirier/?lang=fr
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-202-20261201-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261201T190000
 DTEND;TZID=America/Toronto:20261201T191500
 SUMMARY:Rentrer votre bac de recyclage
@@ -455,7 +135,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-202-20261207-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261207T190000
 DTEND;TZID=America/Toronto:20261207T191500
 SUMMARY:Sortir votre bac de recyclage
@@ -470,7 +150,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-202-20261208-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261208T190000
 DTEND;TZID=America/Toronto:20261208T191500
 SUMMARY:Rentrer votre bac de recyclage
@@ -485,7 +165,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-202-20261214-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261214T190000
 DTEND;TZID=America/Toronto:20261214T191500
 SUMMARY:Sortir votre bac de recyclage
@@ -500,7 +180,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-202-20261215-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261215T190000
 DTEND;TZID=America/Toronto:20261215T191500
 SUMMARY:Rentrer votre bac de recyclage
@@ -515,7 +195,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-202-20261221-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261221T190000
 DTEND;TZID=America/Toronto:20261221T191500
 SUMMARY:Sortir votre bac de recyclage
@@ -530,7 +210,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-202-20261222-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261222T190000
 DTEND;TZID=America/Toronto:20261222T191500
 SUMMARY:Rentrer votre bac de recyclage
@@ -545,7 +225,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-202-20261228-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261228T190000
 DTEND;TZID=America/Toronto:20261228T191500
 SUMMARY:Sortir votre bac de recyclage
@@ -560,9 +240,609 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-202-20261229-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261229T190000
 DTEND;TZID=America/Toronto:20261229T191500
+SUMMARY:Rentrer votre bac de recyclage
+DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
+  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
+ /studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rentrer votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270104-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270104T190000
+DTEND;TZID=America/Toronto:20270104T191500
+SUMMARY:Sortir votre bac de recyclage
+DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
+ de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
+ studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sortir votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270105-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270105T190000
+DTEND;TZID=America/Toronto:20270105T191500
+SUMMARY:Rentrer votre bac de recyclage
+DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
+  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
+ /studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rentrer votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270111-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270111T190000
+DTEND;TZID=America/Toronto:20270111T191500
+SUMMARY:Sortir votre bac de recyclage
+DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
+ de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
+ studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sortir votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270112-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270112T190000
+DTEND;TZID=America/Toronto:20270112T191500
+SUMMARY:Rentrer votre bac de recyclage
+DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
+  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
+ /studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rentrer votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270118-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270118T190000
+DTEND;TZID=America/Toronto:20270118T191500
+SUMMARY:Sortir votre bac de recyclage
+DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
+ de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
+ studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sortir votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270119-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270119T190000
+DTEND;TZID=America/Toronto:20270119T191500
+SUMMARY:Rentrer votre bac de recyclage
+DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
+  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
+ /studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rentrer votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270125-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270125T190000
+DTEND;TZID=America/Toronto:20270125T191500
+SUMMARY:Sortir votre bac de recyclage
+DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
+ de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
+ studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sortir votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270126-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270126T190000
+DTEND;TZID=America/Toronto:20270126T191500
+SUMMARY:Rentrer votre bac de recyclage
+DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
+  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
+ /studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rentrer votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270201-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270201T190000
+DTEND;TZID=America/Toronto:20270201T191500
+SUMMARY:Sortir votre bac de recyclage
+DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
+ de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
+ studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sortir votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270202-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270202T190000
+DTEND;TZID=America/Toronto:20270202T191500
+SUMMARY:Rentrer votre bac de recyclage
+DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
+  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
+ /studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rentrer votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270208-compost-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270208T190000
+DTEND;TZID=America/Toronto:20270208T191500
+SUMMARY:Sortir le bac brun
+DESCRIPTION:Sortir le bac brun.\nLes bacs peuvent être au bord de la rue d
+ e 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://studiozenka
+ i.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sortir le bac brun
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270208-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270208T190000
+DTEND;TZID=America/Toronto:20270208T191500
+SUMMARY:Sortir votre bac de recyclage
+DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
+ de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
+ studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sortir votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270209-compost-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270209T190000
+DTEND;TZID=America/Toronto:20270209T191500
+SUMMARY:Rentrer le bac brun
+DESCRIPTION:Rentrer le bac brun.\nLes bacs peuvent être au bord de la rue 
+ de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://studiozenk
+ ai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rentrer le bac brun
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270209-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270209T190000
+DTEND;TZID=America/Toronto:20270209T191500
+SUMMARY:Rentrer votre bac de recyclage
+DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
+  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
+ /studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rentrer votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270215-compost-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270215T190000
+DTEND;TZID=America/Toronto:20270215T191500
+SUMMARY:Sortir le bac brun
+DESCRIPTION:Sortir le bac brun.\nLes bacs peuvent être au bord de la rue d
+ e 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://studiozenka
+ i.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sortir le bac brun
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270215-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270215T190000
+DTEND;TZID=America/Toronto:20270215T191500
+SUMMARY:Sortir votre bac de recyclage
+DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
+ de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
+ studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sortir votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270216-compost-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270216T190000
+DTEND;TZID=America/Toronto:20270216T191500
+SUMMARY:Rentrer le bac brun
+DESCRIPTION:Rentrer le bac brun.\nLes bacs peuvent être au bord de la rue 
+ de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://studiozenk
+ ai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rentrer le bac brun
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270216-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270216T190000
+DTEND;TZID=America/Toronto:20270216T191500
+SUMMARY:Rentrer votre bac de recyclage
+DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
+  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
+ /studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rentrer votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270218-garbage-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270218T190000
+DTEND;TZID=America/Toronto:20270218T191500
+SUMMARY:Sortir le bac à ordures
+DESCRIPTION:Sortir le bac à ordures.\nLes bacs peuvent être au bord de la
+  rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://studi
+ ozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sortir le bac à ordures
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270219-garbage-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270219T190000
+DTEND;TZID=America/Toronto:20270219T191500
+SUMMARY:Rentrer le bac à ordures
+DESCRIPTION:Rentrer le bac à ordures.\nLes bacs peuvent être au bord de l
+ a rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://stud
+ iozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rentrer le bac à ordures
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270222-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270222T190000
+DTEND;TZID=America/Toronto:20270222T191500
+SUMMARY:Sortir votre bac de recyclage
+DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
+ de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
+ studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sortir votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270223-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270223T190000
+DTEND;TZID=America/Toronto:20270223T191500
+SUMMARY:Rentrer votre bac de recyclage
+DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
+  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
+ /studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rentrer votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270301-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270301T190000
+DTEND;TZID=America/Toronto:20270301T191500
+SUMMARY:Sortir votre bac de recyclage
+DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
+ de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
+ studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sortir votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270302-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270302T190000
+DTEND;TZID=America/Toronto:20270302T191500
+SUMMARY:Rentrer votre bac de recyclage
+DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
+  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
+ /studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rentrer votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270308-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270308T190000
+DTEND;TZID=America/Toronto:20270308T191500
+SUMMARY:Sortir votre bac de recyclage
+DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
+ de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
+ studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sortir votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270309-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270309T190000
+DTEND;TZID=America/Toronto:20270309T191500
+SUMMARY:Rentrer votre bac de recyclage
+DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
+  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
+ /studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rentrer votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270315-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270315T190000
+DTEND;TZID=America/Toronto:20270315T191500
+SUMMARY:Sortir votre bac de recyclage
+DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
+ de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
+ studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sortir votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270316-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270316T190000
+DTEND;TZID=America/Toronto:20270316T191500
+SUMMARY:Rentrer votre bac de recyclage
+DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
+  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
+ /studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rentrer votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270322-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270322T190000
+DTEND;TZID=America/Toronto:20270322T191500
+SUMMARY:Sortir votre bac de recyclage
+DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
+ de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
+ studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sortir votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270323-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270323T190000
+DTEND;TZID=America/Toronto:20270323T191500
+SUMMARY:Rentrer votre bac de recyclage
+DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
+  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
+ /studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rentrer votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270329-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270329T190000
+DTEND;TZID=America/Toronto:20270329T191500
+SUMMARY:Sortir votre bac de recyclage
+DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
+ de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
+ studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sortir votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270330-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270330T190000
+DTEND;TZID=America/Toronto:20270330T191500
+SUMMARY:Rentrer votre bac de recyclage
+DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
+  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
+ /studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rentrer votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270405-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270405T190000
+DTEND;TZID=America/Toronto:20270405T191500
+SUMMARY:Sortir votre bac de recyclage
+DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
+ de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
+ studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sortir votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270406-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270406T190000
+DTEND;TZID=America/Toronto:20270406T191500
+SUMMARY:Rentrer votre bac de recyclage
+DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
+  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
+ /studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rentrer votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270412-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270412T190000
+DTEND;TZID=America/Toronto:20270412T191500
+SUMMARY:Sortir votre bac de recyclage
+DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
+ de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
+ studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sortir votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270413-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270413T190000
+DTEND;TZID=America/Toronto:20270413T191500
+SUMMARY:Rentrer votre bac de recyclage
+DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
+  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
+ /studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rentrer votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270419-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270419T190000
+DTEND;TZID=America/Toronto:20270419T191500
+SUMMARY:Sortir votre bac de recyclage
+DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
+ de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
+ studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sortir votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270420-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270420T190000
+DTEND;TZID=America/Toronto:20270420T191500
+SUMMARY:Rentrer votre bac de recyclage
+DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
+  de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/
+ /studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rentrer votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270426-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270426T190000
+DTEND;TZID=America/Toronto:20270426T191500
+SUMMARY:Sortir votre bac de recyclage
+DESCRIPTION:Sortir votre bac de recyclage.\nLes bacs peuvent être au bord 
+ de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps://
+ studiozenkai.com/2675poirier/?lang=fr
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sortir votre bac de recyclage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-202-20270427-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270427T190000
+DTEND;TZID=America/Toronto:20270427T191500
 SUMMARY:Rentrer votre bac de recyclage
 DESCRIPTION:Rentrer votre bac de recyclage.\nLes bacs peuvent être au bord
   de la rue de 19 h la veille jusqu'à 7 h le jour de la collecte.\nhttps:/

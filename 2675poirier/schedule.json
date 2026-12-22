@@ -1,5 +1,5 @@
 {
- "generated": "2026-10-27T21:26:44+00:00",
+ "generated": "2026-12-22T00:02:12+00:00",
  "address": "2675 boul. Poirier",
  "site_url": "https://studiozenkai.com/2675poirier",
  "timezone": "America/Toronto",
@@ -44,13 +44,15 @@
   ]
  },
  "months": [
-  "2026-10",
-  "2026-11",
-  "2026-12"
+  "2026-12",
+  "2027-01",
+  "2027-02",
+  "2027-03",
+  "2027-04"
  ],
  "range": {
-  "from": "2026-10-01",
-  "to": "2026-12-31"
+  "from": "2026-12-01",
+  "to": "2027-04-30"
  },
  "job_info": {
   "Bins": {
@@ -194,54 +196,6 @@
  },
  "periods": [
   {
-   "index": 0,
-   "start": "2026-10-05",
-   "end": "2026-10-18",
-   "season": "fall",
-   "team": {
-    "Bins": "302",
-    "Front & snow": "102",
-    "Back yard": "101",
-    "Repairs": "202"
-   }
-  },
-  {
-   "index": 1,
-   "start": "2026-10-19",
-   "end": "2026-11-01",
-   "season": "fall",
-   "team": {
-    "Bins": "301",
-    "Front & snow": "302",
-    "Back yard": "102",
-    "Repairs": "101"
-   }
-  },
-  {
-   "index": 2,
-   "start": "2026-11-02",
-   "end": "2026-11-15",
-   "season": "fall",
-   "team": {
-    "Bins": "201",
-    "Front & snow": "301",
-    "Back yard": "302",
-    "Repairs": "102"
-   }
-  },
-  {
-   "index": 3,
-   "start": "2026-11-16",
-   "end": "2026-11-29",
-   "season": "fall",
-   "team": {
-    "Bins": "202",
-    "Front & snow": "201",
-    "Back yard": "301",
-    "Repairs": "302"
-   }
-  },
-  {
    "index": 4,
    "start": "2026-11-30",
    "end": "2026-12-13",
@@ -276,571 +230,105 @@
     "Back yard": "101",
     "Repairs": "202"
    }
+  },
+  {
+   "index": 7,
+   "start": "2027-01-11",
+   "end": "2027-01-24",
+   "season": "winter",
+   "team": {
+    "Bins": "301",
+    "Front & snow": "302",
+    "Back yard": "102",
+    "Repairs": "101"
+   }
+  },
+  {
+   "index": 8,
+   "start": "2027-01-25",
+   "end": "2027-02-07",
+   "season": "winter",
+   "team": {
+    "Bins": "201",
+    "Front & snow": "301",
+    "Back yard": "302",
+    "Repairs": "102"
+   }
+  },
+  {
+   "index": 9,
+   "start": "2027-02-08",
+   "end": "2027-02-21",
+   "season": "winter",
+   "team": {
+    "Bins": "202",
+    "Front & snow": "201",
+    "Back yard": "301",
+    "Repairs": "302"
+   }
+  },
+  {
+   "index": 10,
+   "start": "2027-02-22",
+   "end": "2027-03-07",
+   "season": "winter",
+   "team": {
+    "Bins": "101",
+    "Front & snow": "202",
+    "Back yard": "201",
+    "Repairs": "301"
+   }
+  },
+  {
+   "index": 11,
+   "start": "2027-03-08",
+   "end": "2027-03-21",
+   "season": "winter",
+   "team": {
+    "Bins": "102",
+    "Front & snow": "101",
+    "Back yard": "202",
+    "Repairs": "201"
+   }
+  },
+  {
+   "index": 12,
+   "start": "2027-03-22",
+   "end": "2027-04-04",
+   "season": "winter",
+   "team": {
+    "Bins": "302",
+    "Front & snow": "102",
+    "Back yard": "101",
+    "Repairs": "202"
+   }
+  },
+  {
+   "index": 13,
+   "start": "2027-04-05",
+   "end": "2027-04-18",
+   "season": "spring_summer",
+   "team": {
+    "Bins": "301",
+    "Front & snow": "302",
+    "Back yard": "102",
+    "Repairs": "101"
+   }
+  },
+  {
+   "index": 14,
+   "start": "2027-04-19",
+   "end": "2027-05-02",
+   "season": "spring_summer",
+   "team": {
+    "Bins": "201",
+    "Front & snow": "301",
+    "Back yard": "302",
+    "Repairs": "102"
+   }
   }
  ],
  "days": {
-  "2026-10-05": {
-   "period": 0,
-   "bins": "302",
-   "actions": [
-    {
-     "stream": "compost",
-     "kind": "out",
-     "unit": "302",
-     "note": null
-    },
-    {
-     "stream": "recycling",
-     "kind": "out",
-     "unit": null,
-     "note": null
-    }
-   ]
-  },
-  "2026-10-06": {
-   "period": 0,
-   "bins": "302",
-   "actions": [
-    {
-     "stream": "compost",
-     "kind": "back",
-     "unit": "302",
-     "note": null
-    },
-    {
-     "stream": "recycling",
-     "kind": "back",
-     "unit": null,
-     "note": null
-    }
-   ]
-  },
-  "2026-10-07": {
-   "period": 0,
-   "bins": "302",
-   "actions": []
-  },
-  "2026-10-08": {
-   "period": 0,
-   "bins": "302",
-   "actions": []
-  },
-  "2026-10-09": {
-   "period": 0,
-   "bins": "302",
-   "actions": []
-  },
-  "2026-10-10": {
-   "period": 0,
-   "bins": "302",
-   "actions": []
-  },
-  "2026-10-11": {
-   "period": 0,
-   "bins": "302",
-   "actions": []
-  },
-  "2026-10-12": {
-   "period": 0,
-   "bins": "302",
-   "actions": [
-    {
-     "stream": "compost",
-     "kind": "out",
-     "unit": "302",
-     "note": null
-    },
-    {
-     "stream": "recycling",
-     "kind": "out",
-     "unit": null,
-     "note": null
-    }
-   ]
-  },
-  "2026-10-13": {
-   "period": 0,
-   "bins": "302",
-   "actions": [
-    {
-     "stream": "compost",
-     "kind": "back",
-     "unit": "302",
-     "note": null
-    },
-    {
-     "stream": "recycling",
-     "kind": "back",
-     "unit": null,
-     "note": null
-    }
-   ]
-  },
-  "2026-10-14": {
-   "period": 0,
-   "bins": "302",
-   "actions": []
-  },
-  "2026-10-15": {
-   "period": 0,
-   "bins": "302",
-   "actions": [
-    {
-     "stream": "garbage",
-     "kind": "out",
-     "unit": "302",
-     "note": null
-    }
-   ]
-  },
-  "2026-10-16": {
-   "period": 0,
-   "bins": "302",
-   "actions": [
-    {
-     "stream": "garbage",
-     "kind": "back",
-     "unit": "302",
-     "note": null
-    }
-   ]
-  },
-  "2026-10-17": {
-   "period": 0,
-   "bins": "302",
-   "actions": []
-  },
-  "2026-10-18": {
-   "period": 0,
-   "bins": "302",
-   "actions": []
-  },
-  "2026-10-19": {
-   "period": 1,
-   "bins": "301",
-   "actions": [
-    {
-     "stream": "compost",
-     "kind": "out",
-     "unit": "301",
-     "note": null
-    },
-    {
-     "stream": "recycling",
-     "kind": "out",
-     "unit": null,
-     "note": null
-    }
-   ]
-  },
-  "2026-10-20": {
-   "period": 1,
-   "bins": "301",
-   "actions": [
-    {
-     "stream": "compost",
-     "kind": "back",
-     "unit": "301",
-     "note": null
-    },
-    {
-     "stream": "recycling",
-     "kind": "back",
-     "unit": null,
-     "note": null
-    }
-   ]
-  },
-  "2026-10-21": {
-   "period": 1,
-   "bins": "301",
-   "actions": []
-  },
-  "2026-10-22": {
-   "period": 1,
-   "bins": "301",
-   "actions": []
-  },
-  "2026-10-23": {
-   "period": 1,
-   "bins": "301",
-   "actions": []
-  },
-  "2026-10-24": {
-   "period": 1,
-   "bins": "301",
-   "actions": []
-  },
-  "2026-10-25": {
-   "period": 1,
-   "bins": "301",
-   "actions": []
-  },
-  "2026-10-26": {
-   "period": 1,
-   "bins": "301",
-   "actions": [
-    {
-     "stream": "compost",
-     "kind": "out",
-     "unit": "301",
-     "note": null
-    },
-    {
-     "stream": "recycling",
-     "kind": "out",
-     "unit": null,
-     "note": null
-    }
-   ]
-  },
-  "2026-10-27": {
-   "period": 1,
-   "bins": "301",
-   "actions": [
-    {
-     "stream": "compost",
-     "kind": "back",
-     "unit": "301",
-     "note": null
-    },
-    {
-     "stream": "recycling",
-     "kind": "back",
-     "unit": null,
-     "note": null
-    }
-   ]
-  },
-  "2026-10-28": {
-   "period": 1,
-   "bins": "301",
-   "actions": []
-  },
-  "2026-10-29": {
-   "period": 1,
-   "bins": "301",
-   "actions": [
-    {
-     "stream": "garbage",
-     "kind": "out",
-     "unit": "301",
-     "note": null
-    }
-   ]
-  },
-  "2026-10-30": {
-   "period": 1,
-   "bins": "301",
-   "actions": [
-    {
-     "stream": "garbage",
-     "kind": "back",
-     "unit": "301",
-     "note": null
-    }
-   ]
-  },
-  "2026-10-31": {
-   "period": 1,
-   "bins": "301",
-   "actions": []
-  },
-  "2026-11-01": {
-   "period": 1,
-   "bins": "301",
-   "actions": []
-  },
-  "2026-11-02": {
-   "period": 2,
-   "bins": "201",
-   "actions": [
-    {
-     "stream": "compost",
-     "kind": "out",
-     "unit": "201",
-     "note": null
-    },
-    {
-     "stream": "recycling",
-     "kind": "out",
-     "unit": null,
-     "note": null
-    }
-   ]
-  },
-  "2026-11-03": {
-   "period": 2,
-   "bins": "201",
-   "actions": [
-    {
-     "stream": "compost",
-     "kind": "back",
-     "unit": "201",
-     "note": null
-    },
-    {
-     "stream": "recycling",
-     "kind": "back",
-     "unit": null,
-     "note": null
-    }
-   ]
-  },
-  "2026-11-04": {
-   "period": 2,
-   "bins": "201",
-   "actions": []
-  },
-  "2026-11-05": {
-   "period": 2,
-   "bins": "201",
-   "actions": []
-  },
-  "2026-11-06": {
-   "period": 2,
-   "bins": "201",
-   "actions": []
-  },
-  "2026-11-07": {
-   "period": 2,
-   "bins": "201",
-   "actions": []
-  },
-  "2026-11-08": {
-   "period": 2,
-   "bins": "201",
-   "actions": []
-  },
-  "2026-11-09": {
-   "period": 2,
-   "bins": "201",
-   "actions": [
-    {
-     "stream": "compost",
-     "kind": "out",
-     "unit": "201",
-     "note": null
-    },
-    {
-     "stream": "recycling",
-     "kind": "out",
-     "unit": null,
-     "note": null
-    }
-   ]
-  },
-  "2026-11-10": {
-   "period": 2,
-   "bins": "201",
-   "actions": [
-    {
-     "stream": "compost",
-     "kind": "back",
-     "unit": "201",
-     "note": null
-    },
-    {
-     "stream": "recycling",
-     "kind": "back",
-     "unit": null,
-     "note": null
-    }
-   ]
-  },
-  "2026-11-11": {
-   "period": 2,
-   "bins": "201",
-   "actions": []
-  },
-  "2026-11-12": {
-   "period": 2,
-   "bins": "201",
-   "actions": [
-    {
-     "stream": "garbage",
-     "kind": "out",
-     "unit": "201",
-     "note": null
-    }
-   ]
-  },
-  "2026-11-13": {
-   "period": 2,
-   "bins": "201",
-   "actions": [
-    {
-     "stream": "garbage",
-     "kind": "back",
-     "unit": "201",
-     "note": null
-    }
-   ]
-  },
-  "2026-11-14": {
-   "period": 2,
-   "bins": "201",
-   "actions": []
-  },
-  "2026-11-15": {
-   "period": 2,
-   "bins": "201",
-   "actions": []
-  },
-  "2026-11-16": {
-   "period": 3,
-   "bins": "202",
-   "actions": [
-    {
-     "stream": "compost",
-     "kind": "out",
-     "unit": "202",
-     "note": null
-    },
-    {
-     "stream": "recycling",
-     "kind": "out",
-     "unit": null,
-     "note": null
-    }
-   ]
-  },
-  "2026-11-17": {
-   "period": 3,
-   "bins": "202",
-   "actions": [
-    {
-     "stream": "compost",
-     "kind": "back",
-     "unit": "202",
-     "note": null
-    },
-    {
-     "stream": "recycling",
-     "kind": "back",
-     "unit": null,
-     "note": null
-    }
-   ]
-  },
-  "2026-11-18": {
-   "period": 3,
-   "bins": "202",
-   "actions": []
-  },
-  "2026-11-19": {
-   "period": 3,
-   "bins": "202",
-   "actions": []
-  },
-  "2026-11-20": {
-   "period": 3,
-   "bins": "202",
-   "actions": []
-  },
-  "2026-11-21": {
-   "period": 3,
-   "bins": "202",
-   "actions": []
-  },
-  "2026-11-22": {
-   "period": 3,
-   "bins": "202",
-   "actions": []
-  },
-  "2026-11-23": {
-   "period": 3,
-   "bins": "202",
-   "actions": [
-    {
-     "stream": "compost",
-     "kind": "out",
-     "unit": "202",
-     "note": null
-    },
-    {
-     "stream": "recycling",
-     "kind": "out",
-     "unit": null,
-     "note": null
-    }
-   ]
-  },
-  "2026-11-24": {
-   "period": 3,
-   "bins": "202",
-   "actions": [
-    {
-     "stream": "compost",
-     "kind": "back",
-     "unit": "202",
-     "note": null
-    },
-    {
-     "stream": "recycling",
-     "kind": "back",
-     "unit": null,
-     "note": null
-    }
-   ]
-  },
-  "2026-11-25": {
-   "period": 3,
-   "bins": "202",
-   "actions": []
-  },
-  "2026-11-26": {
-   "period": 3,
-   "bins": "202",
-   "actions": [
-    {
-     "stream": "garbage",
-     "kind": "out",
-     "unit": "202",
-     "note": null
-    }
-   ]
-  },
-  "2026-11-27": {
-   "period": 3,
-   "bins": "202",
-   "actions": [
-    {
-     "stream": "garbage",
-     "kind": "back",
-     "unit": "202",
-     "note": null
-    }
-   ]
-  },
-  "2026-11-28": {
-   "period": 3,
-   "bins": "202",
-   "actions": []
-  },
-  "2026-11-29": {
-   "period": 3,
-   "bins": "202",
-   "actions": []
-  },
-  "2026-11-30": {
-   "period": 4,
-   "bins": "101",
-   "actions": [
-    {
-     "stream": "compost",
-     "kind": "out",
-     "unit": "101",
-     "note": null
-    },
-    {
-     "stream": "recycling",
-     "kind": "out",
-     "unit": null,
-     "note": null
-    }
-   ]
-  },
   "2026-12-01": {
    "period": 4,
    "bins": "101",
@@ -1146,6 +634,1174 @@
    "period": 6,
    "bins": "302",
    "actions": []
+  },
+  "2027-01-01": {
+   "period": 6,
+   "bins": "302",
+   "actions": []
+  },
+  "2027-01-02": {
+   "period": 6,
+   "bins": "302",
+   "actions": []
+  },
+  "2027-01-03": {
+   "period": 6,
+   "bins": "302",
+   "actions": []
+  },
+  "2027-01-04": {
+   "period": 6,
+   "bins": "302",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "out",
+     "unit": "302",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "out",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-01-05": {
+   "period": 6,
+   "bins": "302",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "back",
+     "unit": "302",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "back",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-01-06": {
+   "period": 6,
+   "bins": "302",
+   "actions": []
+  },
+  "2027-01-07": {
+   "period": 6,
+   "bins": "302",
+   "actions": [
+    {
+     "stream": "garbage",
+     "kind": "out",
+     "unit": "302",
+     "note": null
+    }
+   ]
+  },
+  "2027-01-08": {
+   "period": 6,
+   "bins": "302",
+   "actions": [
+    {
+     "stream": "garbage",
+     "kind": "back",
+     "unit": "302",
+     "note": null
+    }
+   ]
+  },
+  "2027-01-09": {
+   "period": 6,
+   "bins": "302",
+   "actions": []
+  },
+  "2027-01-10": {
+   "period": 6,
+   "bins": "302",
+   "actions": []
+  },
+  "2027-01-11": {
+   "period": 7,
+   "bins": "301",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "out",
+     "unit": "301",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "out",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-01-12": {
+   "period": 7,
+   "bins": "301",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "back",
+     "unit": "301",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "back",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-01-13": {
+   "period": 7,
+   "bins": "301",
+   "actions": []
+  },
+  "2027-01-14": {
+   "period": 7,
+   "bins": "301",
+   "actions": []
+  },
+  "2027-01-15": {
+   "period": 7,
+   "bins": "301",
+   "actions": []
+  },
+  "2027-01-16": {
+   "period": 7,
+   "bins": "301",
+   "actions": []
+  },
+  "2027-01-17": {
+   "period": 7,
+   "bins": "301",
+   "actions": []
+  },
+  "2027-01-18": {
+   "period": 7,
+   "bins": "301",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "out",
+     "unit": "301",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "out",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-01-19": {
+   "period": 7,
+   "bins": "301",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "back",
+     "unit": "301",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "back",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-01-20": {
+   "period": 7,
+   "bins": "301",
+   "actions": []
+  },
+  "2027-01-21": {
+   "period": 7,
+   "bins": "301",
+   "actions": [
+    {
+     "stream": "garbage",
+     "kind": "out",
+     "unit": "301",
+     "note": null
+    }
+   ]
+  },
+  "2027-01-22": {
+   "period": 7,
+   "bins": "301",
+   "actions": [
+    {
+     "stream": "garbage",
+     "kind": "back",
+     "unit": "301",
+     "note": null
+    }
+   ]
+  },
+  "2027-01-23": {
+   "period": 7,
+   "bins": "301",
+   "actions": []
+  },
+  "2027-01-24": {
+   "period": 7,
+   "bins": "301",
+   "actions": []
+  },
+  "2027-01-25": {
+   "period": 8,
+   "bins": "201",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "out",
+     "unit": "201",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "out",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-01-26": {
+   "period": 8,
+   "bins": "201",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "back",
+     "unit": "201",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "back",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-01-27": {
+   "period": 8,
+   "bins": "201",
+   "actions": []
+  },
+  "2027-01-28": {
+   "period": 8,
+   "bins": "201",
+   "actions": []
+  },
+  "2027-01-29": {
+   "period": 8,
+   "bins": "201",
+   "actions": []
+  },
+  "2027-01-30": {
+   "period": 8,
+   "bins": "201",
+   "actions": []
+  },
+  "2027-01-31": {
+   "period": 8,
+   "bins": "201",
+   "actions": []
+  },
+  "2027-02-01": {
+   "period": 8,
+   "bins": "201",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "out",
+     "unit": "201",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "out",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-02-02": {
+   "period": 8,
+   "bins": "201",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "back",
+     "unit": "201",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "back",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-02-03": {
+   "period": 8,
+   "bins": "201",
+   "actions": []
+  },
+  "2027-02-04": {
+   "period": 8,
+   "bins": "201",
+   "actions": [
+    {
+     "stream": "garbage",
+     "kind": "out",
+     "unit": "201",
+     "note": null
+    }
+   ]
+  },
+  "2027-02-05": {
+   "period": 8,
+   "bins": "201",
+   "actions": [
+    {
+     "stream": "garbage",
+     "kind": "back",
+     "unit": "201",
+     "note": null
+    }
+   ]
+  },
+  "2027-02-06": {
+   "period": 8,
+   "bins": "201",
+   "actions": []
+  },
+  "2027-02-07": {
+   "period": 8,
+   "bins": "201",
+   "actions": []
+  },
+  "2027-02-08": {
+   "period": 9,
+   "bins": "202",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "out",
+     "unit": "202",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "out",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-02-09": {
+   "period": 9,
+   "bins": "202",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "back",
+     "unit": "202",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "back",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-02-10": {
+   "period": 9,
+   "bins": "202",
+   "actions": []
+  },
+  "2027-02-11": {
+   "period": 9,
+   "bins": "202",
+   "actions": []
+  },
+  "2027-02-12": {
+   "period": 9,
+   "bins": "202",
+   "actions": []
+  },
+  "2027-02-13": {
+   "period": 9,
+   "bins": "202",
+   "actions": []
+  },
+  "2027-02-14": {
+   "period": 9,
+   "bins": "202",
+   "actions": []
+  },
+  "2027-02-15": {
+   "period": 9,
+   "bins": "202",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "out",
+     "unit": "202",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "out",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-02-16": {
+   "period": 9,
+   "bins": "202",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "back",
+     "unit": "202",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "back",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-02-17": {
+   "period": 9,
+   "bins": "202",
+   "actions": []
+  },
+  "2027-02-18": {
+   "period": 9,
+   "bins": "202",
+   "actions": [
+    {
+     "stream": "garbage",
+     "kind": "out",
+     "unit": "202",
+     "note": null
+    }
+   ]
+  },
+  "2027-02-19": {
+   "period": 9,
+   "bins": "202",
+   "actions": [
+    {
+     "stream": "garbage",
+     "kind": "back",
+     "unit": "202",
+     "note": null
+    }
+   ]
+  },
+  "2027-02-20": {
+   "period": 9,
+   "bins": "202",
+   "actions": []
+  },
+  "2027-02-21": {
+   "period": 9,
+   "bins": "202",
+   "actions": []
+  },
+  "2027-02-22": {
+   "period": 10,
+   "bins": "101",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "out",
+     "unit": "101",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "out",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-02-23": {
+   "period": 10,
+   "bins": "101",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "back",
+     "unit": "101",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "back",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-02-24": {
+   "period": 10,
+   "bins": "101",
+   "actions": []
+  },
+  "2027-02-25": {
+   "period": 10,
+   "bins": "101",
+   "actions": []
+  },
+  "2027-02-26": {
+   "period": 10,
+   "bins": "101",
+   "actions": []
+  },
+  "2027-02-27": {
+   "period": 10,
+   "bins": "101",
+   "actions": []
+  },
+  "2027-02-28": {
+   "period": 10,
+   "bins": "101",
+   "actions": []
+  },
+  "2027-03-01": {
+   "period": 10,
+   "bins": "101",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "out",
+     "unit": "101",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "out",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-03-02": {
+   "period": 10,
+   "bins": "101",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "back",
+     "unit": "101",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "back",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-03-03": {
+   "period": 10,
+   "bins": "101",
+   "actions": []
+  },
+  "2027-03-04": {
+   "period": 10,
+   "bins": "101",
+   "actions": [
+    {
+     "stream": "garbage",
+     "kind": "out",
+     "unit": "101",
+     "note": null
+    }
+   ]
+  },
+  "2027-03-05": {
+   "period": 10,
+   "bins": "101",
+   "actions": [
+    {
+     "stream": "garbage",
+     "kind": "back",
+     "unit": "101",
+     "note": null
+    }
+   ]
+  },
+  "2027-03-06": {
+   "period": 10,
+   "bins": "101",
+   "actions": []
+  },
+  "2027-03-07": {
+   "period": 10,
+   "bins": "101",
+   "actions": []
+  },
+  "2027-03-08": {
+   "period": 11,
+   "bins": "102",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "out",
+     "unit": "102",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "out",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-03-09": {
+   "period": 11,
+   "bins": "102",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "back",
+     "unit": "102",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "back",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-03-10": {
+   "period": 11,
+   "bins": "102",
+   "actions": []
+  },
+  "2027-03-11": {
+   "period": 11,
+   "bins": "102",
+   "actions": []
+  },
+  "2027-03-12": {
+   "period": 11,
+   "bins": "102",
+   "actions": []
+  },
+  "2027-03-13": {
+   "period": 11,
+   "bins": "102",
+   "actions": []
+  },
+  "2027-03-14": {
+   "period": 11,
+   "bins": "102",
+   "actions": []
+  },
+  "2027-03-15": {
+   "period": 11,
+   "bins": "102",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "out",
+     "unit": "102",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "out",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-03-16": {
+   "period": 11,
+   "bins": "102",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "back",
+     "unit": "102",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "back",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-03-17": {
+   "period": 11,
+   "bins": "102",
+   "actions": []
+  },
+  "2027-03-18": {
+   "period": 11,
+   "bins": "102",
+   "actions": [
+    {
+     "stream": "garbage",
+     "kind": "out",
+     "unit": "102",
+     "note": null
+    }
+   ]
+  },
+  "2027-03-19": {
+   "period": 11,
+   "bins": "102",
+   "actions": [
+    {
+     "stream": "garbage",
+     "kind": "back",
+     "unit": "102",
+     "note": null
+    }
+   ]
+  },
+  "2027-03-20": {
+   "period": 11,
+   "bins": "102",
+   "actions": []
+  },
+  "2027-03-21": {
+   "period": 11,
+   "bins": "102",
+   "actions": []
+  },
+  "2027-03-22": {
+   "period": 12,
+   "bins": "302",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "out",
+     "unit": "302",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "out",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-03-23": {
+   "period": 12,
+   "bins": "302",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "back",
+     "unit": "302",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "back",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-03-24": {
+   "period": 12,
+   "bins": "302",
+   "actions": []
+  },
+  "2027-03-25": {
+   "period": 12,
+   "bins": "302",
+   "actions": []
+  },
+  "2027-03-26": {
+   "period": 12,
+   "bins": "302",
+   "actions": []
+  },
+  "2027-03-27": {
+   "period": 12,
+   "bins": "302",
+   "actions": []
+  },
+  "2027-03-28": {
+   "period": 12,
+   "bins": "302",
+   "actions": []
+  },
+  "2027-03-29": {
+   "period": 12,
+   "bins": "302",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "out",
+     "unit": "302",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "out",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-03-30": {
+   "period": 12,
+   "bins": "302",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "back",
+     "unit": "302",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "back",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-03-31": {
+   "period": 12,
+   "bins": "302",
+   "actions": []
+  },
+  "2027-04-01": {
+   "period": 12,
+   "bins": "302",
+   "actions": [
+    {
+     "stream": "garbage",
+     "kind": "out",
+     "unit": "302",
+     "note": null
+    }
+   ]
+  },
+  "2027-04-02": {
+   "period": 12,
+   "bins": "302",
+   "actions": [
+    {
+     "stream": "garbage",
+     "kind": "back",
+     "unit": "302",
+     "note": null
+    }
+   ]
+  },
+  "2027-04-03": {
+   "period": 12,
+   "bins": "302",
+   "actions": []
+  },
+  "2027-04-04": {
+   "period": 12,
+   "bins": "302",
+   "actions": []
+  },
+  "2027-04-05": {
+   "period": 13,
+   "bins": "301",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "out",
+     "unit": "301",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "out",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-04-06": {
+   "period": 13,
+   "bins": "301",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "back",
+     "unit": "301",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "back",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-04-07": {
+   "period": 13,
+   "bins": "301",
+   "actions": []
+  },
+  "2027-04-08": {
+   "period": 13,
+   "bins": "301",
+   "actions": []
+  },
+  "2027-04-09": {
+   "period": 13,
+   "bins": "301",
+   "actions": []
+  },
+  "2027-04-10": {
+   "period": 13,
+   "bins": "301",
+   "actions": []
+  },
+  "2027-04-11": {
+   "period": 13,
+   "bins": "301",
+   "actions": []
+  },
+  "2027-04-12": {
+   "period": 13,
+   "bins": "301",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "out",
+     "unit": "301",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "out",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-04-13": {
+   "period": 13,
+   "bins": "301",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "back",
+     "unit": "301",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "back",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-04-14": {
+   "period": 13,
+   "bins": "301",
+   "actions": []
+  },
+  "2027-04-15": {
+   "period": 13,
+   "bins": "301",
+   "actions": [
+    {
+     "stream": "garbage",
+     "kind": "out",
+     "unit": "301",
+     "note": null
+    }
+   ]
+  },
+  "2027-04-16": {
+   "period": 13,
+   "bins": "301",
+   "actions": [
+    {
+     "stream": "garbage",
+     "kind": "back",
+     "unit": "301",
+     "note": null
+    }
+   ]
+  },
+  "2027-04-17": {
+   "period": 13,
+   "bins": "301",
+   "actions": []
+  },
+  "2027-04-18": {
+   "period": 13,
+   "bins": "301",
+   "actions": []
+  },
+  "2027-04-19": {
+   "period": 14,
+   "bins": "201",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "out",
+     "unit": "201",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "out",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-04-20": {
+   "period": 14,
+   "bins": "201",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "back",
+     "unit": "201",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "back",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-04-21": {
+   "period": 14,
+   "bins": "201",
+   "actions": []
+  },
+  "2027-04-22": {
+   "period": 14,
+   "bins": "201",
+   "actions": []
+  },
+  "2027-04-23": {
+   "period": 14,
+   "bins": "201",
+   "actions": []
+  },
+  "2027-04-24": {
+   "period": 14,
+   "bins": "201",
+   "actions": []
+  },
+  "2027-04-25": {
+   "period": 14,
+   "bins": "201",
+   "actions": []
+  },
+  "2027-04-26": {
+   "period": 14,
+   "bins": "201",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "out",
+     "unit": "201",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "out",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-04-27": {
+   "period": 14,
+   "bins": "201",
+   "actions": [
+    {
+     "stream": "compost",
+     "kind": "back",
+     "unit": "201",
+     "note": null
+    },
+    {
+     "stream": "recycling",
+     "kind": "back",
+     "unit": null,
+     "note": null
+    }
+   ]
+  },
+  "2027-04-28": {
+   "period": 14,
+   "bins": "201",
+   "actions": []
+  },
+  "2027-04-29": {
+   "period": 14,
+   "bins": "201",
+   "actions": [
+    {
+     "stream": "garbage",
+     "kind": "out",
+     "unit": "201",
+     "note": null
+    }
+   ]
+  },
+  "2027-04-30": {
+   "period": 14,
+   "bins": "201",
+   "actions": [
+    {
+     "stream": "garbage",
+     "kind": "back",
+     "unit": "201",
+     "note": null
+    }
+   ]
   }
  }
 }

@@ -11,7 +11,7 @@ from reportlab.graphics.barcode import qr
 from reportlab.graphics.shapes import Drawing
 from reportlab.graphics import renderPDF
 
-from rotation import Rules, ROOT, month_bounds, tr
+from rotation import Rules, ROOT, month_bounds, add_months, tr
 
 L10N = {
     "en": {
@@ -51,12 +51,12 @@ def build(year, month, out, R=None, lang="en"):
     c.setFont("Helvetica-Bold", 14); c.drawRightString(W - M, y - 8, mname)
     y -= 28
 
-    # periods: who has which job, for every period overlapping the month
+    # periods: who has which job, for every period overlapping the month and the next one
     cx = [M + 8, M + 128, M + 228, M + 338, M + 428]
     c.setFillColor(INK); c.rect(M, y - 18, gw, 18, stroke=0, fill=1); c.setFillColor(white); c.setFont("Helvetica-Bold", 9)
     for x, h in zip(cx, [T["period"]] + [R.job_name(j, lang) for j in R.jobs]): c.drawString(x, y - 12, h)
     y -= 18
-    first, last = month_bounds(year, month)
+    first = month_bounds(year, month)[0]; last = month_bounds(*add_months(year, month, 1))[1]
     for b in R.periods_overlapping(first, last):
         s, e = R.period_range(b)
         ry = y - 24

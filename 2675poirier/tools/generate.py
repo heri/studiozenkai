@@ -1,6 +1,6 @@
 """Regenerate everything for 2675 boul. Poirier from config.json.
 Usage: python tools/generate.py [YYYY-MM]      (default: current month)
-Writes, for that month and the next two:
+Writes, for that month and the next four (MONTHS):
   schedule.json                 data for the website (both languages)
   ics/unit-XXX.ics              English feed per unit;  ics/unit-XXX-fr.ics  French feed
   print/YYYY-MM.pdf             English printout;       print/YYYY-MM-fr.pdf French printout
@@ -10,7 +10,7 @@ import sys, re, json, datetime as dt
 from rotation import Rules, ROOT, LANGS, ACTION_TEXT, OWN_TEXT, month_bounds, add_months, tr
 from make_pdf import build as build_pdf
 
-MONTHS = 3
+MONTHS = 5
 VTIMEZONE = [
     "BEGIN:VTIMEZONE", "TZID:America/Toronto", "X-LIC-LOCATION:America/Toronto",
     "BEGIN:DAYLIGHT", "TZOFFSETFROM:-0500", "TZOFFSETTO:-0400", "TZNAME:EDT",

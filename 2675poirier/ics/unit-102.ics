@@ -28,44 +28,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2675poirier-102-20261005-duty-front-snow@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261019
-TRANSP:TRANSPARENT
-SUMMARY:On duty: Front & snow
-DESCRIPTION:Oct 5 – Oct 18: Rake front leaves (paper bags\, out with comp
- ost). Shovel and salt if it snows.\n\nCan't do it? Swap with another unit 
- and write it on the calendar in the entrance.\nhttps://studiozenkai.com/26
- 75poirier
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-102-20261019-duty-back-yard@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261102
-TRANSP:TRANSPARENT
-SUMMARY:On duty: Back yard
-DESCRIPTION:Oct 19 – Nov 1: Rake back-yard leaves (paper bags\, out with 
- compost).\n\nCan't do it? Swap with another unit and write it on the calen
- dar in the entrance.\nhttps://studiozenkai.com/2675poirier
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-102-20261102-duty-repairs@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261116
-TRANSP:TRANSPARENT
-SUMMARY:On duty: Repairs
-DESCRIPTION:Nov 2 – Nov 15: Main door lock and handle\, light bulbs (entr
- ance\, hallways)\, stairs\, other small fixes. Post what you fixed (and an
- y receipt) in the WhatsApp group.\n\nCan't do it? Swap with another unit a
- nd write it on the calendar in the entrance.\nhttps://studiozenkai.com/267
- 5poirier
-END:VEVENT
-BEGIN:VEVENT
 UID:2675poirier-102-20261214-duty-bins@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -79,7 +43,7 @@ DESCRIPTION:Dec 14 – Dec 27: Take the compost and garbage bins out at 7pm
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-102-20261228-duty-front-snow@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20270111
 TRANSP:TRANSPARENT
@@ -90,263 +54,82 @@ DESCRIPTION:Dec 28 – Jan 10: After every snowfall: shovel the entrance an
  s://studiozenkai.com/2675poirier
 END:VEVENT
 BEGIN:VEVENT
-UID:2675poirier-102-20261005-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261005T190000
-DTEND;TZID=America/Toronto:20261005T191500
-SUMMARY:Take your Recycling bin out
-DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
- the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
- rier
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Take your Recycling bin out
-TRIGGER:-PT30M
-END:VALARM
+UID:2675poirier-102-20270111-duty-back-yard@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:On duty: Back yard
+DESCRIPTION:Jan 11 – Jan 24: No regular task in winter. Keep the back yar
+ d tidy.\n\nCan't do it? Swap with another unit and write it on the calenda
+ r in the entrance.\nhttps://studiozenkai.com/2675poirier
 END:VEVENT
 BEGIN:VEVENT
-UID:2675poirier-102-20261006-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261006T190000
-DTEND;TZID=America/Toronto:20261006T191500
-SUMMARY:Bring back your Recycling bin
-DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
- m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
- oirier
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Bring back your Recycling bin
-TRIGGER:-PT30M
-END:VALARM
+UID:2675poirier-102-20270125-duty-repairs@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270208
+TRANSP:TRANSPARENT
+SUMMARY:On duty: Repairs
+DESCRIPTION:Jan 25 – Feb 7: Main door lock and handle\, light bulbs (entr
+ ance\, hallways)\, stairs\, other small fixes. Post what you fixed (and an
+ y receipt) in the WhatsApp group.\n\nCan't do it? Swap with another unit a
+ nd write it on the calendar in the entrance.\nhttps://studiozenkai.com/267
+ 5poirier
 END:VEVENT
 BEGIN:VEVENT
-UID:2675poirier-102-20261012-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261012T190000
-DTEND;TZID=America/Toronto:20261012T191500
-SUMMARY:Take your Recycling bin out
-DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
- the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
- rier
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Take your Recycling bin out
-TRIGGER:-PT30M
-END:VALARM
+UID:2675poirier-102-20270308-duty-bins@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270322
+TRANSP:TRANSPARENT
+SUMMARY:On duty: Bins
+DESCRIPTION:Mar 8 – Mar 21: Take the compost and garbage bins out at 7pm 
+ the evening before pickup\, bring them back at 7pm on pickup day. Keep the
+  garbage area clean: no bags on the ground\, lids closed\, never leave bag
+ s beside a full bin. Recycling isn't part of this job: each unit handles i
+ ts own bin.\n\nCan't do it? Swap with another unit and write it on the cal
+ endar in the entrance.\nhttps://studiozenkai.com/2675poirier
 END:VEVENT
 BEGIN:VEVENT
-UID:2675poirier-102-20261013-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261013T190000
-DTEND;TZID=America/Toronto:20261013T191500
-SUMMARY:Bring back your Recycling bin
-DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
- m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
- oirier
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Bring back your Recycling bin
-TRIGGER:-PT30M
-END:VALARM
+UID:2675poirier-102-20270322-duty-front-snow@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270405
+TRANSP:TRANSPARENT
+SUMMARY:On duty: Front & snow
+DESCRIPTION:Mar 22 – Apr 4: After every snowfall: shovel the entrance and
+  stairs\, then salt. Keep bins reachable on pickup days.\n\nCan't do it? S
+ wap with another unit and write it on the calendar in the entrance.\nhttps
+ ://studiozenkai.com/2675poirier
 END:VEVENT
 BEGIN:VEVENT
-UID:2675poirier-102-20261019-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261019T190000
-DTEND;TZID=America/Toronto:20261019T191500
-SUMMARY:Take your Recycling bin out
-DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
- the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
- rier
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Take your Recycling bin out
-TRIGGER:-PT30M
-END:VALARM
+UID:2675poirier-102-20270405-duty-back-yard@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:On duty: Back yard
+DESCRIPTION:Apr 5 – Apr 18: Back garden maintenance: weeding\, tidying\, 
+ watering.\n\nCan't do it? Swap with another unit and write it on the calen
+ dar in the entrance.\nhttps://studiozenkai.com/2675poirier
 END:VEVENT
 BEGIN:VEVENT
-UID:2675poirier-102-20261020-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261020T190000
-DTEND;TZID=America/Toronto:20261020T191500
-SUMMARY:Bring back your Recycling bin
-DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
- m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
- oirier
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Bring back your Recycling bin
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-102-20261026-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261026T190000
-DTEND;TZID=America/Toronto:20261026T191500
-SUMMARY:Take your Recycling bin out
-DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
- the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
- rier
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Take your Recycling bin out
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-102-20261027-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261027T190000
-DTEND;TZID=America/Toronto:20261027T191500
-SUMMARY:Bring back your Recycling bin
-DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
- m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
- oirier
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Bring back your Recycling bin
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-102-20261102-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261102T190000
-DTEND;TZID=America/Toronto:20261102T191500
-SUMMARY:Take your Recycling bin out
-DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
- the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
- rier
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Take your Recycling bin out
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-102-20261103-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261103T190000
-DTEND;TZID=America/Toronto:20261103T191500
-SUMMARY:Bring back your Recycling bin
-DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
- m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
- oirier
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Bring back your Recycling bin
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-102-20261109-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261109T190000
-DTEND;TZID=America/Toronto:20261109T191500
-SUMMARY:Take your Recycling bin out
-DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
- the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
- rier
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Take your Recycling bin out
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-102-20261110-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261110T190000
-DTEND;TZID=America/Toronto:20261110T191500
-SUMMARY:Bring back your Recycling bin
-DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
- m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
- oirier
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Bring back your Recycling bin
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-102-20261116-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261116T190000
-DTEND;TZID=America/Toronto:20261116T191500
-SUMMARY:Take your Recycling bin out
-DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
- the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
- rier
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Take your Recycling bin out
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-102-20261117-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261117T190000
-DTEND;TZID=America/Toronto:20261117T191500
-SUMMARY:Bring back your Recycling bin
-DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
- m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
- oirier
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Bring back your Recycling bin
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-102-20261123-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261123T190000
-DTEND;TZID=America/Toronto:20261123T191500
-SUMMARY:Take your Recycling bin out
-DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
- the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
- rier
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Take your Recycling bin out
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-102-20261124-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261124T190000
-DTEND;TZID=America/Toronto:20261124T191500
-SUMMARY:Bring back your Recycling bin
-DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
- m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
- oirier
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Bring back your Recycling bin
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2675poirier-102-20261130-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
-DTSTART;TZID=America/Toronto:20261130T190000
-DTEND;TZID=America/Toronto:20261130T191500
-SUMMARY:Take your Recycling bin out
-DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
- the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
- rier
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Take your Recycling bin out
-TRIGGER:-PT30M
-END:VALARM
+UID:2675poirier-102-20270419-duty-repairs@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270503
+TRANSP:TRANSPARENT
+SUMMARY:On duty: Repairs
+DESCRIPTION:Apr 19 – May 2: Main door lock and handle\, light bulbs (entr
+ ance\, hallways)\, stairs\, other small fixes. Post what you fixed (and an
+ y receipt) in the WhatsApp group.\n\nCan't do it? Swap with another unit a
+ nd write it on the calendar in the entrance.\nhttps://studiozenkai.com/267
+ 5poirier
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-102-20261201-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261201T190000
 DTEND;TZID=America/Toronto:20261201T191500
 SUMMARY:Bring back your Recycling bin
@@ -361,7 +144,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-102-20261207-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261207T190000
 DTEND;TZID=America/Toronto:20261207T191500
 SUMMARY:Take your Recycling bin out
@@ -376,7 +159,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-102-20261208-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261208T190000
 DTEND;TZID=America/Toronto:20261208T191500
 SUMMARY:Bring back your Recycling bin
@@ -391,7 +174,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-102-20261214-compost-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261214T190000
 DTEND;TZID=America/Toronto:20261214T191500
 SUMMARY:Take Compost bin out
@@ -405,7 +188,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-102-20261214-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261214T190000
 DTEND;TZID=America/Toronto:20261214T191500
 SUMMARY:Take your Recycling bin out
@@ -420,7 +203,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-102-20261215-compost-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261215T190000
 DTEND;TZID=America/Toronto:20261215T191500
 SUMMARY:Bring back Compost bin
@@ -434,7 +217,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-102-20261215-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261215T190000
 DTEND;TZID=America/Toronto:20261215T191500
 SUMMARY:Bring back your Recycling bin
@@ -449,7 +232,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-102-20261221-compost-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261221T190000
 DTEND;TZID=America/Toronto:20261221T191500
 SUMMARY:Take Compost bin out
@@ -463,7 +246,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-102-20261221-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261221T190000
 DTEND;TZID=America/Toronto:20261221T191500
 SUMMARY:Take your Recycling bin out
@@ -478,7 +261,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-102-20261222-compost-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261222T190000
 DTEND;TZID=America/Toronto:20261222T191500
 SUMMARY:Bring back Compost bin
@@ -492,7 +275,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-102-20261222-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261222T190000
 DTEND;TZID=America/Toronto:20261222T191500
 SUMMARY:Bring back your Recycling bin
@@ -507,7 +290,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-102-20261224-garbage-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261224T190000
 DTEND;TZID=America/Toronto:20261224T191500
 SUMMARY:Take Garbage bin out (confirm date)
@@ -522,7 +305,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-102-20261225-garbage-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261225T190000
 DTEND;TZID=America/Toronto:20261225T191500
 SUMMARY:Bring back Garbage bin (confirm date)
@@ -537,7 +320,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-102-20261228-recycling-out@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261228T190000
 DTEND;TZID=America/Toronto:20261228T191500
 SUMMARY:Take your Recycling bin out
@@ -552,9 +335,603 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2675poirier-102-20261229-recycling-back@studiozenkai.com
-DTSTAMP:20261027T212644Z
+DTSTAMP:20261222T000212Z
 DTSTART;TZID=America/Toronto:20261229T190000
 DTEND;TZID=America/Toronto:20261229T191500
+SUMMARY:Bring back your Recycling bin
+DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
+ m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
+ oirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bring back your Recycling bin
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270104-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270104T190000
+DTEND;TZID=America/Toronto:20270104T191500
+SUMMARY:Take your Recycling bin out
+DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
+ the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
+ rier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Take your Recycling bin out
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270105-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270105T190000
+DTEND;TZID=America/Toronto:20270105T191500
+SUMMARY:Bring back your Recycling bin
+DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
+ m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
+ oirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bring back your Recycling bin
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270111-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270111T190000
+DTEND;TZID=America/Toronto:20270111T191500
+SUMMARY:Take your Recycling bin out
+DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
+ the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
+ rier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Take your Recycling bin out
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270112-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270112T190000
+DTEND;TZID=America/Toronto:20270112T191500
+SUMMARY:Bring back your Recycling bin
+DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
+ m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
+ oirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bring back your Recycling bin
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270118-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270118T190000
+DTEND;TZID=America/Toronto:20270118T191500
+SUMMARY:Take your Recycling bin out
+DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
+ the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
+ rier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Take your Recycling bin out
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270119-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270119T190000
+DTEND;TZID=America/Toronto:20270119T191500
+SUMMARY:Bring back your Recycling bin
+DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
+ m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
+ oirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bring back your Recycling bin
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270125-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270125T190000
+DTEND;TZID=America/Toronto:20270125T191500
+SUMMARY:Take your Recycling bin out
+DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
+ the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
+ rier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Take your Recycling bin out
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270126-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270126T190000
+DTEND;TZID=America/Toronto:20270126T191500
+SUMMARY:Bring back your Recycling bin
+DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
+ m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
+ oirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bring back your Recycling bin
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270201-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270201T190000
+DTEND;TZID=America/Toronto:20270201T191500
+SUMMARY:Take your Recycling bin out
+DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
+ the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
+ rier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Take your Recycling bin out
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270202-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270202T190000
+DTEND;TZID=America/Toronto:20270202T191500
+SUMMARY:Bring back your Recycling bin
+DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
+ m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
+ oirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bring back your Recycling bin
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270208-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270208T190000
+DTEND;TZID=America/Toronto:20270208T191500
+SUMMARY:Take your Recycling bin out
+DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
+ the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
+ rier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Take your Recycling bin out
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270209-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270209T190000
+DTEND;TZID=America/Toronto:20270209T191500
+SUMMARY:Bring back your Recycling bin
+DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
+ m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
+ oirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bring back your Recycling bin
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270215-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270215T190000
+DTEND;TZID=America/Toronto:20270215T191500
+SUMMARY:Take your Recycling bin out
+DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
+ the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
+ rier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Take your Recycling bin out
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270216-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270216T190000
+DTEND;TZID=America/Toronto:20270216T191500
+SUMMARY:Bring back your Recycling bin
+DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
+ m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
+ oirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bring back your Recycling bin
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270222-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270222T190000
+DTEND;TZID=America/Toronto:20270222T191500
+SUMMARY:Take your Recycling bin out
+DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
+ the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
+ rier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Take your Recycling bin out
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270223-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270223T190000
+DTEND;TZID=America/Toronto:20270223T191500
+SUMMARY:Bring back your Recycling bin
+DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
+ m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
+ oirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bring back your Recycling bin
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270301-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270301T190000
+DTEND;TZID=America/Toronto:20270301T191500
+SUMMARY:Take your Recycling bin out
+DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
+ the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
+ rier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Take your Recycling bin out
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270302-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270302T190000
+DTEND;TZID=America/Toronto:20270302T191500
+SUMMARY:Bring back your Recycling bin
+DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
+ m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
+ oirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bring back your Recycling bin
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270308-compost-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270308T190000
+DTEND;TZID=America/Toronto:20270308T191500
+SUMMARY:Take Compost bin out
+DESCRIPTION:Take Compost bin out.\nBins may be at the curb from 7pm the eve
+ ning before to 7am on pickup day.\nhttps://studiozenkai.com/2675poirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Take Compost bin out
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270308-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270308T190000
+DTEND;TZID=America/Toronto:20270308T191500
+SUMMARY:Take your Recycling bin out
+DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
+ the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
+ rier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Take your Recycling bin out
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270309-compost-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270309T190000
+DTEND;TZID=America/Toronto:20270309T191500
+SUMMARY:Bring back Compost bin
+DESCRIPTION:Bring back Compost bin.\nBins may be at the curb from 7pm the e
+ vening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bring back Compost bin
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270309-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270309T190000
+DTEND;TZID=America/Toronto:20270309T191500
+SUMMARY:Bring back your Recycling bin
+DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
+ m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
+ oirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bring back your Recycling bin
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270315-compost-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270315T190000
+DTEND;TZID=America/Toronto:20270315T191500
+SUMMARY:Take Compost bin out
+DESCRIPTION:Take Compost bin out.\nBins may be at the curb from 7pm the eve
+ ning before to 7am on pickup day.\nhttps://studiozenkai.com/2675poirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Take Compost bin out
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270315-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270315T190000
+DTEND;TZID=America/Toronto:20270315T191500
+SUMMARY:Take your Recycling bin out
+DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
+ the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
+ rier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Take your Recycling bin out
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270316-compost-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270316T190000
+DTEND;TZID=America/Toronto:20270316T191500
+SUMMARY:Bring back Compost bin
+DESCRIPTION:Bring back Compost bin.\nBins may be at the curb from 7pm the e
+ vening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bring back Compost bin
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270316-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270316T190000
+DTEND;TZID=America/Toronto:20270316T191500
+SUMMARY:Bring back your Recycling bin
+DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
+ m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
+ oirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bring back your Recycling bin
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270318-garbage-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270318T190000
+DTEND;TZID=America/Toronto:20270318T191500
+SUMMARY:Take Garbage bin out
+DESCRIPTION:Take Garbage bin out.\nBins may be at the curb from 7pm the eve
+ ning before to 7am on pickup day.\nhttps://studiozenkai.com/2675poirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Take Garbage bin out
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270319-garbage-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270319T190000
+DTEND;TZID=America/Toronto:20270319T191500
+SUMMARY:Bring back Garbage bin
+DESCRIPTION:Bring back Garbage bin.\nBins may be at the curb from 7pm the e
+ vening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bring back Garbage bin
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270322-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270322T190000
+DTEND;TZID=America/Toronto:20270322T191500
+SUMMARY:Take your Recycling bin out
+DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
+ the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
+ rier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Take your Recycling bin out
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270323-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270323T190000
+DTEND;TZID=America/Toronto:20270323T191500
+SUMMARY:Bring back your Recycling bin
+DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
+ m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
+ oirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bring back your Recycling bin
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270329-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270329T190000
+DTEND;TZID=America/Toronto:20270329T191500
+SUMMARY:Take your Recycling bin out
+DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
+ the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
+ rier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Take your Recycling bin out
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270330-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270330T190000
+DTEND;TZID=America/Toronto:20270330T191500
+SUMMARY:Bring back your Recycling bin
+DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
+ m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
+ oirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bring back your Recycling bin
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270405-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270405T190000
+DTEND;TZID=America/Toronto:20270405T191500
+SUMMARY:Take your Recycling bin out
+DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
+ the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
+ rier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Take your Recycling bin out
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270406-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270406T190000
+DTEND;TZID=America/Toronto:20270406T191500
+SUMMARY:Bring back your Recycling bin
+DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
+ m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
+ oirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bring back your Recycling bin
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270412-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270412T190000
+DTEND;TZID=America/Toronto:20270412T191500
+SUMMARY:Take your Recycling bin out
+DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
+ the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
+ rier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Take your Recycling bin out
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270413-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270413T190000
+DTEND;TZID=America/Toronto:20270413T191500
+SUMMARY:Bring back your Recycling bin
+DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
+ m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
+ oirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bring back your Recycling bin
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270419-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270419T190000
+DTEND;TZID=America/Toronto:20270419T191500
+SUMMARY:Take your Recycling bin out
+DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
+ the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
+ rier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Take your Recycling bin out
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270420-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270420T190000
+DTEND;TZID=America/Toronto:20270420T191500
+SUMMARY:Bring back your Recycling bin
+DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
+ m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p
+ oirier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bring back your Recycling bin
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270426-recycling-out@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270426T190000
+DTEND;TZID=America/Toronto:20270426T191500
+SUMMARY:Take your Recycling bin out
+DESCRIPTION:Take your Recycling bin out.\nBins may be at the curb from 7pm 
+ the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675poi
+ rier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Take your Recycling bin out
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2675poirier-102-20270427-recycling-back@studiozenkai.com
+DTSTAMP:20261222T000212Z
+DTSTART;TZID=America/Toronto:20270427T190000
+DTEND;TZID=America/Toronto:20270427T191500
 SUMMARY:Bring back your Recycling bin
 DESCRIPTION:Bring back your Recycling bin.\nBins may be at the curb from 7p
  m the evening before to 7am on pickup day.\nhttps://studiozenkai.com/2675p

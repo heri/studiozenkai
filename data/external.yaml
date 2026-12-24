@@ -18,8 +18,21 @@ sites:
     domain: mychallengecoin.app
     blog: https://mychallengecoin.app/blog
     icon: images/sites/mychallengecoin.png
+  auchaletrouge:
+    name: L'Étoile Rouge
+    domain: auchaletrouge.com
+    blog: https://www.auchaletrouge.com/locale/en?redirect_to=%2Fp%2Fletoile-rouge%2Fblogue
+    icon: images/sites/auchaletrouge.svg
 
 posts:
+  - site: castoros
+    date: "2026-12-24"
+    title: "A Jarvis for your chalet? Why a model alone will never be enough"
+    url: "https://castoros.app/locale/en?redirect_to=%2Fblog%2Fjarvis-chalet-modele-seul"
+  - site: auchaletrouge
+    date: "2026-12-24"
+    title: "Going up North: the history of chalets in the Laurentians, from fishing camps to Airbnb"
+    url: "https://www.auchaletrouge.com/locale/en?redirect_to=%2Fp%2Fletoile-rouge%2Fblogue%2Fhistoire-des-chalets-des-laurentides"
   - site: stlaurentai
     date: "2026-12-21"
     title: "Reading the label: what 35B, Q4 and LoRA mean, and how open models compare with Claude, Gemini and GPT"

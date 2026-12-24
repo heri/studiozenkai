@@ -1,34 +1,44 @@
 {{- /* "Latest posts" at the bottom of a project card.
-       Params: site (key in data/external.yaml), or posts (slice of content/post file names, newest first) */ -}}
+       Params: site (key in data/external.yaml: its 3 latest articles),
+               posts (slice of content/post file names),
+               or both: the two are mixed, newest first. */ -}}
 {{- $format := "Jan 2, 2006" -}}
+{{- $items := slice -}}
+{{- $all := slice -}}
+{{- $site := dict -}}
+{{- with .site -}}
+{{- $site = index site.Data.external.sites . -}}
+{{- $all = sort (where site.Data.external.posts "site" .) "date" "desc" -}}
+{{- range first 3 $all -}}
+{{- $items = $items | append (dict "day" .date "ext" .) -}}
+{{- end -}}
+{{- end -}}
+{{- range .posts -}}
+{{- with site.GetPage (printf "/post/%s" .) -}}
+{{- $items = $items | append (dict "day" (.Date.Format "2006-01-02") "page" .) -}}
+{{- else }}{{ errorf "project-posts: no post named %q" . }}
+{{- end -}}
+{{- end -}}
+{{- $items = sort $items "day" "desc" -}}
 <div class="project-posts">
-                            {{- with .site }}
-                            {{- $site := index site.Data.external.sites . }}
-                            {{- $posts := sort (where site.Data.external.posts "site" .) "date" "desc" }}
-                            <h3>Latest posts</h3>
+                            <h3>Latest post{{ if gt (len $items) 1 }}s{{ end }}</h3>
                             <ul>
-                                {{- range first 3 $posts }}
+                                {{- range $items }}
+                                {{- with .ext }}
                                 {{ partial "external-item.html" (dict "post" . "format" $format) }}
                                 {{- end }}
-                            </ul>
-                            {{- if gt (len $posts) 3 }}
-                            <p class="project-more">{{ partial "external-link.html" (dict "text" (printf "All %d posts on %s" (len $posts) $site.domain) "url" $site.blog) }}</p>
-                            {{- end }}
-                            {{- else }}
-                            <h3>Latest post{{ if gt (len .posts) 1 }}s{{ end }}</h3>
-                            <ul>
-                                {{- range .posts }}
-                                {{- with site.GetPage (printf "/post/%s" .) }}
+                                {{- with .page }}
                                 <li>
                                     <a href="{{ .Permalink }}">{{ .Title }}</a>
                                     {{- if not .Date.IsZero }}
                                     <div class="meta">{{ .Date.Format $format }}</div>
                                     {{- end }}
                                 </li>
-                                {{- else }}{{ errorf "project-posts: no post named %q" . }}
                                 {{- end }}
                                 {{- end }}
                             </ul>
+                            {{- if gt (len $all) 3 }}
+                            <p class="project-more">{{ partial "external-link.html" (dict "text" (printf "All %d posts on %s" (len $all) $site.domain) "url" $site.blog) }}</p>
                             {{- end }}
                         </div>
 {{- /* trim */ -}}

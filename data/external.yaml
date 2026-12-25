@@ -25,6 +25,14 @@ sites:
     icon: images/sites/auchaletrouge.svg
 
 posts:
+  - site: auchaletrouge
+    date: "2026-12-25"
+    title: "The chalet's hot tub: for the photo or for your health? We read the studies"
+    url: "https://www.auchaletrouge.com/locale/en?redirect_to=%2Fp%2Fletoile-rouge%2Fblogue%2Fle-spa-mythe-ou-medecine"
+  - site: stlaurentai
+    date: "2026-12-24"
+    title: "Canada helped invent modern AI. Why doesn’t it have a frontier model?"
+    url: "https://stlaurentai.ca/blog/why-no-frontier-model/?lang=en"
   - site: castoros
     date: "2026-12-24"
     title: "A Jarvis for your chalet? Why a model alone will never be enough"
@@ -33,6 +41,10 @@ posts:
     date: "2026-12-24"
     title: "Going up North: the history of chalets in the Laurentians, from fishing camps to Airbnb"
     url: "https://www.auchaletrouge.com/locale/en?redirect_to=%2Fp%2Fletoile-rouge%2Fblogue%2Fhistoire-des-chalets-des-laurentides"
+  - site: mychallengecoin
+    date: "2026-12-23"
+    title: "How Nordic Parents Raise Their Kids: What Norway Does Before Age 12"
+    url: "https://mychallengecoin.app/blog/nordic-parenting-norway-children-sports-model"
   - site: stlaurentai
     date: "2026-12-21"
     title: "Reading the label: what 35B, Q4 and LoRA mean, and how open models compare with Claude, Gemini and GPT"

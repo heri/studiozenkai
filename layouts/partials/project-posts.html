@@ -19,7 +19,7 @@
 {{- else }}{{ errorf "project-posts: no post named %q" . }}
 {{- end -}}
 {{- end -}}
-{{- $items = sort $items "day" "desc" -}}
+{{- $items = first 3 (sort $items "day" "desc") -}}
 <div class="project-posts">
                             <h3>Latest post{{ if gt (len $items) 1 }}s{{ end }}</h3>
                             <ul>
